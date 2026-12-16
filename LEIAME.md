@@ -1,5 +1,7 @@
 # Dados do estudo "mercados líquidos de custo baixo" (Hyperliquid, MEXC e Binance), 16/12/2026
 
+> ERRATA 16/12 ~14:30Z: correções de apresentação no fim deste arquivo e nos dois RESULTADOS_*.md (seeds na MEXC testadas aos 30 min, não 15; sem vantagem após agrupar anúncios; carteiras 51% x 23% na amostra publicada). Dados inalterados.
+
 Repositório público só de dados de mercado, para análise externa. Sem código de operação, sem credenciais, sem dados de contas próprias, nada selado. Endereços de carteiras que aparecem são de terceiros e públicos (ranking e fills públicos da Hyperliquid; transações públicas da BSC).
 Coleta: API pública gratuita, lida pelo navegador do notebook do André (Brasil) em 16/12/2026. A nuvem do Claude não alcança esses hosts.
 Horários em UTC; tempos em milissegundos Unix salvo indicação. Integridade: SHA256SUMS na raiz.
@@ -34,7 +36,7 @@ A memória do navegador foi perdida, então os dados foram baixados de novo às 
 ## mexc/
 - `mexc_listagens_seeds_contratos_20261216.json.gz` (coleta ~12:55Z):
   - `novas_listagens`: 131 pares Spot USDT ativos listados 01/06-08/12/2026: s, t0 (1ª vela de 5 min), fee taker, vol1 (US$ na 1ª hora), p0, ent (preço no fim da 1ª hora), p24, p7 (preço 24 h e 7 d depois da entrada), mx/mx7 (máxima/entrada em ~20 d e 7 d), lastH (nº de velas de 1 h obtidas; 500 = teto da API ≈ 20,8 d), perp (perp aberto na 1ª hora), perpOpenH, n4 (resultado líquido da venda no perp).
-  - `seeds_perp_mexc_S1`: H-SEED-QUEDA no perp da MEXC por seed (status, entrada, bruto, funding, líquido, stop). Atenção: o campo `gross` foi gravado como entrada/saída−1; o correto para venda é 1−saída/entrada, corrigido em `s1_resumo_seeds_perp_mexc.py` (números do relatório já corrigidos).
+  - `seeds_perp_mexc_S1`: H-SEED-QUEDA no perp da MEXC por seed (entrada aos 30 min, não aos 15) (status, entrada, bruto, funding, líquido, stop). Atenção: o campo `gross` foi gravado como entrada/saída−1; o correto para venda é 1−saída/entrada, corrigido em `s1_resumo_seeds_perp_mexc.py` (números do relatório já corrigidos).
   - `seeds_cobertura`: para as 78 seeds da Binance, símbolo do perp na MEXC, horas entre abertura do perp e o anúncio Binance, volume 24 h, spread, taxa; presença e volume na Hyperliquid.
   - `primeira_vela_diaria_desde_20260525`: [1ª vela diária desde 25/05, nº de dias] por par Spot USDT.
   - `spot_taxas`, `contratos_detalhe`, `contratos_ticker`: taxas por par/contrato, datas de abertura dos contratos e ticker de 24 h.
@@ -47,3 +49,13 @@ A memória do navegador foi perdida, então os dados foram baixados de novo às 
 - `scripts_seeds/`: scripts de coleta e análise e os resultados de 11/12 (RESULTADOS_SEEDS_20261211.txt, PREREG_H_SEED_QUEDA_20261211.md).
 - `gravador/`: código e LEIAME do gravador seeds+BNB. A versão em uso roda no servidor do projeto (instalada 15/12, leitura prevista 02/01); os dados que ele grava (velas e livros das seeds, pools BNB/Four.meme, foto horária de liquidez) ficam lá e NÃO estão incluídos.
 - Restrição: derivativos da Binance vedados a residentes no Brasil (só Spot).
+
+## ERRATA (16/12/2026 ~14:30Z, após auditoria independente do gerente)
+Correções de apresentação; dados e scripts não mudaram e nenhum teste novo foi feito.
+1. Seeds no perp da MEXC (S1): as 56 entradas foram no fecho da 1ª vela de 30 min (entryLagMin = 30 em todas), não aos 15 min. A hipótese literal dos 15 min NÃO foi testada na MEXC.
+2. S1: o IC90 −2,2/+7,4% é da MÉDIA (+2,7%); o IC90 da mediana (+3,4%) é −0,4/+8,2%.
+3. S1: o pré-registro manda agrupar anúncios conjuntos. Agrupado (44 anúncios), a média cai para +1,25% (IC90 por blocos −3,5/+6,1%); sem o anúncio conjunto 1000CHEEMS+TST (09/02/2025, ~+56%), a média por anúncio vai a −0,03%. A diferença 2025 x 2026 não é estatisticamente demonstrada (permutação p≈0,32). Leitura correta: sem evidência de vantagem.
+4. S1: o funding de 2025 NÃO ficou todo zerado: 5 eventos de 2025 têm funding registrado; os de 2023-2024 e parte de 2025 ficaram zerados (paginação).
+5. Carteiras Hyperliquid: os 62% x 24% vieram da amostra da madrugada, que não está publicada. Na amostra publicada (rebaixada às 13Z) o resultado é 51% x 23% (dobra recente) e 24% x 24% (dobra anterior). O lucro do decil recente é muito concentrado (sem a melhor carteira, o PnL médio cai de ~US$91 mil para ~US$11 mil).
+6. Medianas da MEXC (N1/N2): os valores publicados usam o elemento central superior em amostras pares; pela mediana convencional, N1 −3,7% (dev) / −6,7% (val) e N2 −18,5% / −22,4%. A conclusão (comprar perde) não muda.
+7. MEXC "0 de 48 fizeram 10×": a janela coberta foi ~20,8 dias (teto da API), não 30.

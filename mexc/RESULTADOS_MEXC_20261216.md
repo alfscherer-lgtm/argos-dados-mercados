@@ -24,3 +24,13 @@ Protocolo: adendo MEXC em PROTOCOLO_PROSPECCAO_HL_20261216.md (congelado ~13:10Z
 
 ## Conclusão MEXC
 Dá para operar da conta do André (Brasil fora da lista vedada; taxa de futuros a mais baixa das três). Nada do que foi testado tem vantagem: as moedas novas perdem e são poucas; a queda das seeds funciona no perp da MEXC só de forma fraca e instável.
+
+## ERRATA (16/12/2026 ~14:30Z, após auditoria independente do gerente)
+Correções de apresentação; dados e scripts não mudaram e nenhum teste novo foi feito.
+1. Seeds no perp da MEXC (S1): as 56 entradas foram no fecho da 1ª vela de 30 min (entryLagMin = 30 em todas), não aos 15 min. A hipótese literal dos 15 min NÃO foi testada na MEXC.
+2. S1: o IC90 −2,2/+7,4% é da MÉDIA (+2,7%); o IC90 da mediana (+3,4%) é −0,4/+8,2%.
+3. S1: o pré-registro manda agrupar anúncios conjuntos. Agrupado (44 anúncios), a média cai para +1,25% (IC90 por blocos −3,5/+6,1%); sem o anúncio conjunto 1000CHEEMS+TST (09/02/2025, ~+56%), a média por anúncio vai a −0,03%. A diferença 2025 x 2026 não é estatisticamente demonstrada (permutação p≈0,32). Leitura correta: sem evidência de vantagem.
+4. S1: o funding de 2025 NÃO ficou todo zerado: 5 eventos de 2025 têm funding registrado; os de 2023-2024 e parte de 2025 ficaram zerados (paginação).
+5. Carteiras Hyperliquid: os 62% x 24% vieram da amostra da madrugada, que não está publicada. Na amostra publicada (rebaixada às 13Z) o resultado é 51% x 23% (dobra recente) e 24% x 24% (dobra anterior). O lucro do decil recente é muito concentrado (sem a melhor carteira, o PnL médio cai de ~US$91 mil para ~US$11 mil).
+6. Medianas da MEXC (N1/N2): os valores publicados usam o elemento central superior em amostras pares; pela mediana convencional, N1 −3,7% (dev) / −6,7% (val) e N2 −18,5% / −22,4%. A conclusão (comprar perde) não muda.
+7. MEXC "0 de 48 fizeram 10×": a janela coberta foi ~20,8 dias (teto da API), não 30.
