@@ -59,3 +59,24 @@ Correções de apresentação; dados e scripts não mudaram e nenhum teste novo 
 5. Carteiras Hyperliquid: os 62% x 24% vieram da amostra da madrugada, que não está publicada. Na amostra publicada (rebaixada às 13Z) o resultado é 51% x 23% (dobra recente) e 24% x 24% (dobra anterior). O lucro do decil recente é muito concentrado (sem a melhor carteira, o PnL médio cai de ~US$91 mil para ~US$11 mil).
 6. Medianas da MEXC (N1/N2): os valores publicados usam o elemento central superior em amostras pares; pela mediana convencional, N1 −3,7% (dev) / −6,7% (val) e N2 −18,5% / −22,4%. A conclusão (comprar perde) não muda.
 7. MEXC "0 de 48 fizeram 10×": a janela coberta foi ~20,8 dias (teto da API), não 30.
+
+## Pacotes 1 e 2 do plano de dados do Neon (coleta de 16/12/2026, só coleta, nenhum teste rodado)
+
+### binance/pacote1_spot_futuros_5m/ (fonte: data.binance.vision, checksum oficial conferido em todos os 14.190 arquivos, 0 falhas)
+- Universo (`universo.json`, `universo.py`): BTCUSDT + os 29 pares USDT de maior volume no Spot em **novembro de 2025** (início da janela, para evitar viés de sobrevivência), excluindo stablecoins, ouro tokenizado, wrapped e alavancados. Todos têm perpétuo USDT-M. Lista: BTC, ETH, ZEC, SOL, XRP, BNB, ASTER, DOGE, GIGGLE, DASH, ICP, TRX, MMT, SUI, ZEN, UNI, FIL, LTC, ADA, TAO, STRK, LINK, NEAR, XPL, TRUMP, KITE, AVAX, ZBT, PUMP, ENA.
+- Janela: 01/12/2025 a 15/12/2026 (UTC). Arquivos `dados/{PAR}__{conjunto}.csv.gz`, um por par e conjunto:
+  - `spot_klines_5m`: velas Spot 5 min com `taker_buy_base_volume` e `taker_buy_quote_volume`. **Tempos em microssegundos** (`open_time_us`, padrão da Binance Spot desde 2025). ~109.440 linhas por par.
+  - `markPriceKlines_5m` e `indexPriceKlines_5m` (perpétuo USDT-M): tempos em ms. **Falta 29/06/2026** (arquivo ausente na fonte).
+  - `metrics` (perpétuo, 5 min): open interest, razões long/short de top traders (contas e posições), razão long/short geral e razão de volume taker.
+  - `fundingRate`: taxa de funding liquidada, com intervalo em horas. **Só até 30/11/2026**: o arquivo mensal de dezembro ainda não existe na fonte.
+- `manifesto_*.json`: cada arquivo baixado com o resultado da conferência do checksum. `baixar.py` reproduz a coleta.
+
+### hyperliquid/pacote2_api_1h/ (fonte: API pública api.hyperliquid.xyz/info, coleta 16/12/2026)
+- `dados/perpDexs.json` e `dados/metaAndAssetCtxs_todos_dexs.json`: contexto atual de todos os perps, do dex principal e de cada dex HIP-3 (11 dexes), separados por dex.
+- Seleção: perps não deslistados com volume nocional de 24 h ≥ US$ 2 mi no momento da coleta, mais BTC, ETH, SOL e HYPE: **112 perps, 71 deles HIP-3** (nome com prefixo `dex:`, por exemplo `xyz:` e `io:`). Lista e volume em `selecao` dentro do arquivo de velas. Atenção: o universo foi escolhido pelo volume **de hoje**, então tem viés de sobrevivência.
+- `dados/hl_velas_1h.json.gz`: velas de 1 h `[t, o, h, l, c, v_moeda, n_negocios]`. A API só entrega as 5.000 mais recentes: cobertura de 21/05/2026 16h até 16/12/2026 00h UTC (perps mais novos têm menos; mínimo 514 velas).
+- `dados/hl_funding_1h.json.gz`: fundingHistory completo na mesma janela, `[t, fundingRate, premium]` (funding horário, com o prêmio).
+- `hl.py` reproduz a coleta.
+
+### Fora destes pacotes (por decisão de 16/12)
+Livro L2 gravado, arquivos S3 pagos (requester pays) e qualquer gravador novo. Nenhuma hipótese foi testada com estes dados; as hipóteses serão congeladas antes de 19/12.
