@@ -1,0 +1,791 @@
+[
+ {
+  "sym": "MONUSDT",
+  "listagem_spot_ms": 1796205600000,
+  "perp_1a_vela_ms": 1796083200000,
+  "perp_antes_do_spot_min": 2040.0,
+  "perp_preco_m15": 0.00934,
+  "short_stop15_bruto": 0.08886509635974293,
+  "short_stop30_bruto": 0.08886509635974293,
+  "short_stop50_bruto": 0.08886509635974293,
+  "funding_24h_soma": null,
+  "funding_24h_n": 0,
+  "funding_max_abs": null
+ },
+ {
+  "sym": "PREDICTUSDT",
+  "listagem_spot_ms": 1796983200000,
+  "perp_1a_vela_ms": 1796860800000,
+  "perp_antes_do_spot_min": 2040.0
+ },
+ {
+  "sym": "HYPEUSDT",
+  "listagem_spot_ms": 1790247600000,
+  "perp_1a_vela_ms": 1788220800000,
+  "perp_antes_do_spot_min": 33780.0,
+  "perp_preco_m15": 91.433,
+  "short_stop15_bruto": -0.027539291065588944,
+  "short_stop30_bruto": -0.027539291065588944,
+  "short_stop50_bruto": -0.027539291065588944,
+  "funding_24h_soma": -4.4760000000000005e-05,
+  "funding_24h_n": 6,
+  "funding_max_abs": 4.991e-05
+ },
+ {
+  "sym": "牛来USDT",
+  "listagem_spot_ms": 1788964200000,
+  "perp_1a_vela_ms": 1788220800000,
+  "perp_antes_do_spot_min": 12390.0,
+  "perp_preco_m15": 0.10342,
+  "short_stop15_bruto": 0.1899052407658094,
+  "short_stop30_bruto": 0.1899052407658094,
+  "short_stop50_bruto": 0.1899052407658094,
+  "funding_24h_soma": 0.00062702,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00028423
+ },
+ {
+  "sym": "MARSCOINUSDT",
+  "listagem_spot_ms": 1788526800000,
+  "perp_1a_vela_ms": 1788255900000,
+  "perp_antes_do_spot_min": 4515.0,
+  "perp_preco_m15": 0.16298,
+  "short_stop15_bruto": -0.15,
+  "short_stop30_bruto": -0.3,
+  "short_stop50_bruto": -0.5,
+  "funding_24h_soma": 0.00241105,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00052784
+ },
+ {
+  "sym": "AEROUSDT",
+  "listagem_spot_ms": 1784304000000,
+  "perp_1a_vela_ms": 1782864000000,
+  "perp_antes_do_spot_min": 24000.0,
+  "perp_preco_m15": 0.4936,
+  "short_stop15_bruto": 0.08670988654781198,
+  "short_stop30_bruto": 0.08670988654781198,
+  "short_stop50_bruto": 0.08670988654781198,
+  "funding_24h_soma": -0.0016478,
+  "funding_24h_n": 5,
+  "funding_max_abs": 0.00049365
+ },
+ {
+  "sym": "REUSDT",
+  "listagem_spot_ms": 1781791200000,
+  "perp_1a_vela_ms": 1781791200000,
+  "perp_antes_do_spot_min": 0.0,
+  "perp_preco_m15": 0.4113,
+  "short_stop15_bruto": -0.15,
+  "short_stop30_bruto": -0.3,
+  "short_stop50_bruto": -0.5,
+  "funding_24h_soma": -0.03623482,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.01911143
+ },
+ {
+  "sym": "GENIUSUSDT",
+  "listagem_spot_ms": 1779451200000,
+  "perp_1a_vela_ms": 1777593600000,
+  "perp_antes_do_spot_min": 30960.0,
+  "perp_preco_m15": 0.6171,
+  "short_stop15_bruto": -0.05396208070004871,
+  "short_stop30_bruto": -0.05396208070004871,
+  "short_stop50_bruto": -0.05396208070004871,
+  "funding_24h_soma": 0.00010563,
+  "funding_24h_n": 5,
+  "funding_max_abs": 9.437e-05
+ },
+ {
+  "sym": "OPGUSDT",
+  "listagem_spot_ms": 1779451200000,
+  "perp_1a_vela_ms": 1777593600000,
+  "perp_antes_do_spot_min": 30960.0,
+  "perp_preco_m15": 0.2725,
+  "short_stop15_bruto": 0.23009174311926617,
+  "short_stop30_bruto": 0.23009174311926617,
+  "short_stop50_bruto": 0.23009174311926617,
+  "funding_24h_soma": -0.00112736,
+  "funding_24h_n": 5,
+  "funding_max_abs": 0.00059201
+ },
+ {
+  "sym": "AIGENSYNUSDT",
+  "listagem_spot_ms": 1778778000000,
+  "perp_1a_vela_ms": 1777593600000,
+  "perp_antes_do_spot_min": 19740.0,
+  "perp_preco_m15": 0.04817,
+  "short_stop15_bruto": 0.15320739049200738,
+  "short_stop30_bruto": 0.15320739049200738,
+  "short_stop50_bruto": 0.15320739049200738,
+  "funding_24h_soma": -0.00426653,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.0024686
+ },
+ {
+  "sym": "MEGAUSDT",
+  "listagem_spot_ms": 1777546800000,
+  "perp_1a_vela_ms": 1775001600000,
+  "perp_antes_do_spot_min": 42420.0,
+  "perp_preco_m15": 0.18766,
+  "short_stop15_bruto": 0.1716402003623574,
+  "short_stop30_bruto": 0.1716402003623574,
+  "short_stop50_bruto": 0.1716402003623574,
+  "funding_24h_soma": -0.00407852,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00465456
+ },
+ {
+  "sym": "CHIPUSDT",
+  "listagem_spot_ms": 1776778200000,
+  "perp_1a_vela_ms": 1776323700000,
+  "perp_antes_do_spot_min": 7575.0,
+  "perp_preco_m15": 0.04718,
+  "short_stop15_bruto": -0.15,
+  "short_stop30_bruto": -0.3,
+  "short_stop50_bruto": -0.5,
+  "funding_24h_soma": -0.02217778,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.01388848
+ },
+ {
+  "sym": "CFGUSDT",
+  "listagem_spot_ms": 1773666000000,
+  "perp_1a_vela_ms": 1773666000000,
+  "perp_antes_do_spot_min": 0.0,
+  "perp_preco_m15": 0.2129,
+  "short_stop15_bruto": -0.15,
+  "short_stop30_bruto": 0.22686707374354165,
+  "short_stop50_bruto": 0.22686707374354165,
+  "funding_24h_soma": -0.03688411,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00924837
+ },
+ {
+  "sym": "KATUSDT",
+  "listagem_spot_ms": 1773838800000,
+  "perp_1a_vela_ms": 1772427600000,
+  "perp_antes_do_spot_min": 23520.0,
+  "perp_preco_m15": 0.01294,
+  "short_stop15_bruto": 0.19938176197836177,
+  "short_stop30_bruto": 0.19938176197836177,
+  "short_stop50_bruto": 0.19938176197836177,
+  "funding_24h_soma": -0.00828475,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00403709
+ },
+ {
+  "sym": "ROBOUSDT",
+  "listagem_spot_ms": 1772641800000,
+  "perp_1a_vela_ms": 1772323200000,
+  "perp_antes_do_spot_min": 5310.0,
+  "perp_preco_m15": 0.04545,
+  "short_stop15_bruto": 0.06204620462046195,
+  "short_stop30_bruto": 0.06204620462046195,
+  "short_stop50_bruto": 0.06204620462046195,
+  "funding_24h_soma": -0.01132286,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00311597
+ },
+ {
+  "sym": "ESPUSDT",
+  "listagem_spot_ms": 1770901200000,
+  "perp_1a_vela_ms": 1770711000000,
+  "perp_antes_do_spot_min": 3170.0,
+  "perp_preco_m15": 0.07424,
+  "short_stop15_bruto": -0.15,
+  "short_stop30_bruto": 0.21282327586206895,
+  "short_stop50_bruto": 0.21282327586206895,
+  "funding_24h_soma": -0.0314012,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00774737
+ },
+ {
+  "sym": "ZAMAUSDT",
+  "listagem_spot_ms": 1770037200000,
+  "perp_1a_vela_ms": 1769904000000,
+  "perp_antes_do_spot_min": 2220.0,
+  "perp_preco_m15": 0.0326,
+  "short_stop15_bruto": -0.15,
+  "short_stop30_bruto": 0.042944785276073594,
+  "short_stop50_bruto": 0.042944785276073594,
+  "funding_24h_soma": -0.00081529,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00043199
+ },
+ {
+  "sym": "SENTUSDT",
+  "listagem_spot_ms": 1769086800000,
+  "perp_1a_vela_ms": 1767225600000,
+  "perp_antes_do_spot_min": 31020.0,
+  "perp_preco_m15": 0.02687,
+  "short_stop15_bruto": -0.15,
+  "short_stop30_bruto": 0.07145515444733908,
+  "short_stop50_bruto": 0.07145515444733908,
+  "funding_24h_soma": -0.0014423799999999998,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00120934
+ },
+ {
+  "sym": "FOGOUSDT",
+  "listagem_spot_ms": 1768485600000,
+  "perp_1a_vela_ms": 1768053600000,
+  "perp_antes_do_spot_min": 7200.0,
+  "perp_preco_m15": 0.05517,
+  "short_stop15_bruto": 0.25176726481783573,
+  "short_stop30_bruto": 0.25176726481783573,
+  "short_stop50_bruto": 0.25176726481783573,
+  "funding_24h_soma": -0.00645497,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00347861
+ },
+ {
+  "sym": "币安人生USDT",
+  "listagem_spot_ms": 1767794400000,
+  "perp_1a_vela_ms": 1767225600000,
+  "perp_antes_do_spot_min": 9480.0,
+  "perp_preco_m15": 0.16085,
+  "short_stop15_bruto": 0.2552067143301212,
+  "short_stop30_bruto": 0.2552067143301212,
+  "short_stop50_bruto": 0.2552067143301212,
+  "funding_24h_soma": 0.0006485,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.000228
+ },
+ {
+  "sym": "ZKPUSDT",
+  "listagem_spot_ms": 1767794400000,
+  "perp_1a_vela_ms": 1767225600000,
+  "perp_antes_do_spot_min": 9480.0,
+  "perp_preco_m15": 0.16801,
+  "short_stop15_bruto": -0.15,
+  "short_stop30_bruto": -0.3,
+  "short_stop50_bruto": -0.0028569727992382443,
+  "funding_24h_soma": -0.0681928,
+  "funding_24h_n": 22,
+  "funding_max_abs": 0.02
+ },
+ {
+  "sym": "BANKUSDT",
+  "listagem_spot_ms": 1763042400000,
+  "perp_1a_vela_ms": 1761955200000,
+  "perp_antes_do_spot_min": 18120.0,
+  "perp_preco_m15": 0.06566,
+  "short_stop15_bruto": 0.21519951264087722,
+  "short_stop30_bruto": 0.21519951264087722,
+  "short_stop50_bruto": 0.21519951264087722,
+  "funding_24h_soma": 0.00030000000000000003,
+  "funding_24h_n": 6,
+  "funding_max_abs": 5e-05
+ },
+ {
+  "sym": "METUSDT",
+  "listagem_spot_ms": 1763042400000,
+  "perp_1a_vela_ms": 1761955200000,
+  "perp_antes_do_spot_min": 18120.0,
+  "perp_preco_m15": 0.4775,
+  "short_stop15_bruto": 0.05738219895287955,
+  "short_stop30_bruto": 0.05738219895287955,
+  "short_stop50_bruto": 0.05738219895287955,
+  "funding_24h_soma": -0.00089843,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00040624
+ },
+ {
+  "sym": "GIGGLEUSDT",
+  "listagem_spot_ms": 1761372000000,
+  "perp_1a_vela_ms": 1760003100000,
+  "perp_antes_do_spot_min": 22815.0,
+  "perp_preco_m15": 222.49,
+  "short_stop15_bruto": -0.15,
+  "short_stop30_bruto": -0.07649782012674722,
+  "short_stop50_bruto": -0.07649782012674722,
+  "funding_24h_soma": 0.00132085,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00048465
+ },
+ {
+  "sym": "ASTERUSDT",
+  "listagem_spot_ms": 1759752000000,
+  "perp_1a_vela_ms": 1759276800000,
+  "perp_antes_do_spot_min": 7920.0,
+  "perp_preco_m15": 2.0794,
+  "short_stop15_bruto": 0.011493700105799864,
+  "short_stop30_bruto": 0.011493700105799864,
+  "short_stop50_bruto": 0.011493700105799864,
+  "funding_24h_soma": 0.00026996,
+  "funding_24h_n": 5,
+  "funding_max_abs": 6.996e-05
+ },
+ {
+  "sym": "AVNTUSDT",
+  "listagem_spot_ms": 1757912400000,
+  "perp_1a_vela_ms": 1757430000000,
+  "perp_antes_do_spot_min": 8040.0,
+  "perp_preco_m15": 1.07384,
+  "short_stop15_bruto": -0.15,
+  "short_stop30_bruto": -0.3,
+  "short_stop50_bruto": -0.037361245623184214,
+  "funding_24h_soma": -0.00464394,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00155523
+ },
+ {
+  "sym": "PUMPUSDT",
+  "listagem_spot_ms": 1757593800000,
+  "perp_1a_vela_ms": 1756684800000,
+  "perp_antes_do_spot_min": 15150.0,
+  "perp_preco_m15": 0.005556,
+  "short_stop15_bruto": -0.09989200863930892,
+  "short_stop30_bruto": -0.09989200863930892,
+  "short_stop50_bruto": -0.09989200863930892,
+  "funding_24h_soma": 0.00030000000000000003,
+  "funding_24h_n": 6,
+  "funding_max_abs": 5e-05
+ },
+ {
+  "sym": "WLFIUSDT",
+  "listagem_spot_ms": 1756731600000,
+  "perp_1a_vela_ms": 1756684800000,
+  "perp_antes_do_spot_min": 780.0,
+  "perp_preco_m15": 0.2962,
+  "short_stop15_bruto": 0.2312626603646185,
+  "short_stop30_bruto": 0.2312626603646185,
+  "short_stop50_bruto": 0.2312626603646185,
+  "funding_24h_soma": 0.00010570000000000002,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00021631
+ },
+ {
+  "sym": "SYRUPUSDT",
+  "listagem_spot_ms": 1746543600000,
+  "perp_1a_vela_ms": 1746606600000,
+  "perp_antes_do_spot_min": -1050.0
+ },
+ {
+  "sym": "KMNOUSDT",
+  "listagem_spot_ms": 1746543600000,
+  "perp_1a_vela_ms": 1746057600000,
+  "perp_antes_do_spot_min": 8100.0,
+  "perp_preco_m15": 0.07958,
+  "short_stop15_bruto": 0.13923096255340528,
+  "short_stop30_bruto": 0.13923096255340528,
+  "short_stop50_bruto": 0.13923096255340528,
+  "funding_24h_soma": -0.00916903,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00405185
+ },
+ {
+  "sym": "ONDOUSDT",
+  "listagem_spot_ms": 1744380000000,
+  "perp_1a_vela_ms": 1743465600000,
+  "perp_antes_do_spot_min": 15240.0,
+  "perp_preco_m15": 0.8892,
+  "short_stop15_bruto": -0.010008996851102125,
+  "short_stop30_bruto": -0.010008996851102125,
+  "short_stop50_bruto": -0.010008996851102125,
+  "funding_24h_soma": -0.00105886,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00063112
+ },
+ {
+  "sym": "BIGTIMEUSDT",
+  "listagem_spot_ms": 1744380000000,
+  "perp_1a_vela_ms": 1743465600000,
+  "perp_antes_do_spot_min": 15240.0,
+  "perp_preco_m15": 0.07634,
+  "short_stop15_bruto": 0.061697668325910504,
+  "short_stop30_bruto": 0.061697668325910504,
+  "short_stop50_bruto": 0.061697668325910504,
+  "funding_24h_soma": -0.00020569,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00016586
+ },
+ {
+  "sym": "VIRTUALUSDT",
+  "listagem_spot_ms": 1744380000000,
+  "perp_1a_vela_ms": 1743465600000,
+  "perp_antes_do_spot_min": 15240.0,
+  "perp_preco_m15": 0.5554,
+  "short_stop15_bruto": -0.013323730644580367,
+  "short_stop30_bruto": -0.013323730644580367,
+  "short_stop50_bruto": -0.013323730644580367,
+  "funding_24h_soma": -0.00451431,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00136465
+ },
+ {
+  "sym": "MUBARAKUSDT",
+  "listagem_spot_ms": 1743109200000,
+  "perp_1a_vela_ms": 1742219100000,
+  "perp_antes_do_spot_min": 14835.0,
+  "perp_preco_m15": 0.1241,
+  "short_stop15_bruto": 0.2973408541498791,
+  "short_stop30_bruto": 0.2973408541498791,
+  "short_stop50_bruto": 0.2973408541498791,
+  "funding_24h_soma": 0.00030000000000000003,
+  "funding_24h_n": 6,
+  "funding_max_abs": 5e-05
+ },
+ {
+  "sym": "BROCCOLI714USDT",
+  "listagem_spot_ms": 1743109200000,
+  "perp_1a_vela_ms": 1742547600000,
+  "perp_antes_do_spot_min": 9360.0,
+  "perp_preco_m15": 0.07314,
+  "short_stop15_bruto": 0.26168990976210005,
+  "short_stop30_bruto": 0.26168990976210005,
+  "short_stop50_bruto": 0.26168990976210005,
+  "funding_24h_soma": -0.0002034,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.0004534
+ },
+ {
+  "sym": "TUTUSDT",
+  "listagem_spot_ms": 1743109200000,
+  "perp_1a_vela_ms": 1742461200000,
+  "perp_antes_do_spot_min": 10800.0,
+  "perp_preco_m15": 0.0431,
+  "short_stop15_bruto": -0.15,
+  "short_stop30_bruto": 0.0879350348027843,
+  "short_stop50_bruto": 0.0879350348027843,
+  "funding_24h_soma": -0.03675428,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.02
+ },
+ {
+  "sym": "BANANAS31USDT",
+  "listagem_spot_ms": 1743109200000,
+  "perp_1a_vela_ms": 1742634900000,
+  "perp_antes_do_spot_min": 7905.0,
+  "perp_preco_m15": 0.006991,
+  "short_stop15_bruto": 0.23730510656558435,
+  "short_stop30_bruto": 0.23730510656558435,
+  "short_stop50_bruto": 0.23730510656558435,
+  "funding_24h_soma": -0.00157354,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00149604
+ },
+ {
+  "sym": "REDUSDT",
+  "listagem_spot_ms": 1740736800000,
+  "perp_1a_vela_ms": 1741276800000,
+  "perp_antes_do_spot_min": -9000.0
+ },
+ {
+  "sym": "1000CHEEMSUSDT",
+  "listagem_spot_ms": 1739098800000,
+  "perp_1a_vela_ms": 1738368000000,
+  "perp_antes_do_spot_min": 12180.0,
+  "perp_preco_m15": 0.0012731,
+  "short_stop15_bruto": 0.45251747702458567,
+  "short_stop30_bruto": 0.45251747702458567,
+  "short_stop50_bruto": 0.45251747702458567,
+  "funding_24h_soma": -0.00306031,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.0012812
+ },
+ {
+  "sym": "TSTUSDT",
+  "listagem_spot_ms": 1739098800000,
+  "perp_1a_vela_ms": 1739106000000,
+  "perp_antes_do_spot_min": -120.0
+ },
+ {
+  "sym": "TRUMPUSDT",
+  "listagem_spot_ms": 1737275400000,
+  "perp_1a_vela_ms": 1737205200000,
+  "perp_antes_do_spot_min": 1170.0,
+  "perp_preco_m15": 53.317,
+  "short_stop15_bruto": -0.15,
+  "short_stop30_bruto": -0.3,
+  "short_stop50_bruto": -0.05966202149408262,
+  "funding_24h_soma": 0.00497098,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00265219
+ },
+ {
+  "sym": "AIXBTUSDT",
+  "listagem_spot_ms": 1736514000000,
+  "perp_1a_vela_ms": 1735689600000,
+  "perp_antes_do_spot_min": 13740.0,
+  "perp_preco_m15": 0.53411,
+  "short_stop15_bruto": 0.10726254891314513,
+  "short_stop30_bruto": 0.10726254891314513,
+  "short_stop50_bruto": 0.10726254891314513,
+  "funding_24h_soma": 0.00030000000000000003,
+  "funding_24h_n": 6,
+  "funding_max_abs": 5e-05
+ },
+ {
+  "sym": "CGPTUSDT",
+  "listagem_spot_ms": 1736514000000,
+  "perp_1a_vela_ms": 1735689600000,
+  "perp_antes_do_spot_min": 13740.0,
+  "perp_preco_m15": 0.37356,
+  "short_stop15_bruto": 0.12094442659813687,
+  "short_stop30_bruto": 0.12094442659813687,
+  "short_stop50_bruto": 0.12094442659813687,
+  "funding_24h_soma": -0.06220107,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.02
+ },
+ {
+  "sym": "COOKIEUSDT",
+  "listagem_spot_ms": 1736514000000,
+  "perp_1a_vela_ms": 1736249400000,
+  "perp_antes_do_spot_min": 4410.0,
+  "perp_preco_m15": 0.5799,
+  "short_stop15_bruto": 0.09432660803586823,
+  "short_stop30_bruto": 0.09432660803586823,
+  "short_stop50_bruto": 0.09432660803586823,
+  "funding_24h_soma": 6.921e-05,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00018079
+ },
+ {
+  "sym": "VELODROMEUSDT",
+  "listagem_spot_ms": 1734098400000,
+  "perp_1a_vela_ms": 1734106500000,
+  "perp_antes_do_spot_min": -135.0
+ },
+ {
+  "sym": "USUALUSDT",
+  "listagem_spot_ms": 1732010400000,
+  "perp_1a_vela_ms": 1734526800000,
+  "perp_antes_do_spot_min": -41940.0
+ },
+ {
+  "sym": "MEUSDT",
+  "listagem_spot_ms": 1733842800000,
+  "perp_1a_vela_ms": 1733850000000,
+  "perp_antes_do_spot_min": -120.0
+ },
+ {
+  "sym": "ACXUSDT",
+  "listagem_spot_ms": 1733490000000,
+  "perp_1a_vela_ms": 1733497200000,
+  "perp_antes_do_spot_min": -120.0
+ },
+ {
+  "sym": "ORCAUSDT",
+  "listagem_spot_ms": 1733490000000,
+  "perp_1a_vela_ms": 1733497200000,
+  "perp_antes_do_spot_min": -120.0
+ },
+ {
+  "sym": "ACTUSDT",
+  "listagem_spot_ms": 1731319200000,
+  "perp_1a_vela_ms": 1731327300000,
+  "perp_antes_do_spot_min": -135.0
+ },
+ {
+  "sym": "PNUTUSDT",
+  "listagem_spot_ms": 1731319200000,
+  "perp_1a_vela_ms": 1731328200000,
+  "perp_antes_do_spot_min": -150.0
+ },
+ {
+  "sym": "COWUSDT",
+  "listagem_spot_ms": 1730894400000,
+  "perp_1a_vela_ms": 1730899800000,
+  "perp_antes_do_spot_min": -90.0
+ },
+ {
+  "sym": "CETUSUSDT",
+  "listagem_spot_ms": 1730894400000,
+  "perp_1a_vela_ms": 1730901600000,
+  "perp_antes_do_spot_min": -120.0
+ },
+ {
+  "sym": "SCRUSDT",
+  "listagem_spot_ms": 1728640800000,
+  "perp_1a_vela_ms": 1729591200000,
+  "perp_antes_do_spot_min": -15840.0
+ },
+ {
+  "sym": "EIGENUSDT",
+  "listagem_spot_ms": 1727758800000,
+  "perp_1a_vela_ms": 1727762400000,
+  "perp_antes_do_spot_min": -60.0
+ },
+ {
+  "sym": "NEIROUSDT",
+  "listagem_spot_ms": 1726480800000,
+  "perp_1a_vela_ms": 1726486320000,
+  "perp_antes_do_spot_min": -92.0
+ },
+ {
+  "sym": "TURBOUSDT",
+  "listagem_spot_ms": 1726480800000,
+  "perp_1a_vela_ms": 1725148800000,
+  "perp_antes_do_spot_min": 22200.0,
+  "perp_preco_m15": 0.004319,
+  "short_stop15_bruto": -0.06969205834683967,
+  "short_stop30_bruto": -0.06969205834683967,
+  "short_stop50_bruto": -0.06969205834683967,
+  "funding_24h_soma": -0.0003252,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00027581
+ },
+ {
+  "sym": "1MBABYDOGEUSDT",
+  "listagem_spot_ms": 1726480800000,
+  "perp_1a_vela_ms": 1726486500000,
+  "perp_antes_do_spot_min": -95.0
+ },
+ {
+  "sym": "TONUSDT",
+  "listagem_spot_ms": 1723111200000,
+  "perp_1a_vela_ms": 1722470400000,
+  "perp_antes_do_spot_min": 10680.0,
+  "perp_preco_m15": 6.1144,
+  "short_stop15_bruto": -0.060676435954468255,
+  "short_stop30_bruto": -0.060676435954468255,
+  "short_stop50_bruto": -0.060676435954468255,
+  "funding_24h_soma": -0.00117563,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00033372
+ },
+ {
+  "sym": "ZROUSDT",
+  "listagem_spot_ms": 1718888400000,
+  "perp_1a_vela_ms": 1718893800000,
+  "perp_antes_do_spot_min": -90.0
+ },
+ {
+  "sym": "TAOUSDT",
+  "listagem_spot_ms": 1712836800000,
+  "perp_1a_vela_ms": 1712845800000,
+  "perp_antes_do_spot_min": -150.0
+ },
+ {
+  "sym": "TNSRUSDT",
+  "listagem_spot_ms": 1712590200000,
+  "perp_1a_vela_ms": 1712595600000,
+  "perp_antes_do_spot_min": -90.0
+ },
+ {
+  "sym": "BOMEUSDT",
+  "listagem_spot_ms": 1710592200000,
+  "perp_1a_vela_ms": 1710592200000,
+  "perp_antes_do_spot_min": 0.0,
+  "perp_preco_m15": 0.0238,
+  "short_stop15_bruto": -0.15,
+  "short_stop30_bruto": 0.30079831932773116,
+  "short_stop50_bruto": 0.30079831932773116,
+  "funding_24h_soma": 0.00250782,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.0006252
+ },
+ {
+  "sym": "METISUSDT",
+  "listagem_spot_ms": 1710158400000,
+  "perp_1a_vela_ms": 1710232200000,
+  "perp_antes_do_spot_min": -1230.0
+ },
+ {
+  "sym": "WIFUSDT",
+  "listagem_spot_ms": 1709647200000,
+  "perp_1a_vela_ms": 1709251200000,
+  "perp_antes_do_spot_min": 6600.0,
+  "perp_preco_m15": 1.6008,
+  "short_stop15_bruto": -0.15,
+  "short_stop30_bruto": -0.3,
+  "short_stop50_bruto": -0.3275862068965516,
+  "funding_24h_soma": 0.00555687,
+  "funding_24h_n": 6,
+  "funding_max_abs": 0.00191398
+ },
+ {
+  "sym": "AXLUSDT",
+  "listagem_spot_ms": 1709292600000,
+  "perp_1a_vela_ms": 1709307000000,
+  "perp_antes_do_spot_min": -240.0
+ },
+ {
+  "sym": "STRKUSDT",
+  "listagem_spot_ms": 1708434000000,
+  "perp_1a_vela_ms": 1708448400000,
+  "perp_antes_do_spot_min": -240.0
+ },
+ {
+  "sym": "DYMUSDT",
+  "listagem_spot_ms": 1707238800000,
+  "perp_1a_vela_ms": 1707289200000,
+  "perp_antes_do_spot_min": -840.0
+ },
+ {
+  "sym": "RONINUSDT",
+  "listagem_spot_ms": 1707139800000,
+  "perp_1a_vela_ms": 1707193800000,
+  "perp_antes_do_spot_min": -900.0
+ },
+ {
+  "sym": "PYTHUSDT",
+  "listagem_spot_ms": 1706875200000,
+  "perp_1a_vela_ms": 1706745600000,
+  "perp_antes_do_spot_min": 2160.0,
+  "perp_preco_m15": 0.5066,
+  "short_stop15_bruto": 0.02447690485590226,
+  "short_stop30_bruto": 0.02447690485590226,
+  "short_stop50_bruto": 0.02447690485590226,
+  "funding_24h_soma": 0.00025,
+  "funding_24h_n": 5,
+  "funding_max_abs": 5e-05
+ },
+ {
+  "sym": "JUPUSDT",
+  "listagem_spot_ms": 1706716800000,
+  "perp_1a_vela_ms": 1706725800000,
+  "perp_antes_do_spot_min": -150.0
+ },
+ {
+  "sym": "BONKUSDT",
+  "listagem_spot_ms": 1702627200000,
+  "perp_1a_vela_ms": null
+ },
+ {
+  "sym": "1000SATSUSDT",
+  "listagem_spot_ms": 1702382400000,
+  "perp_1a_vela_ms": 1702389600000,
+  "perp_antes_do_spot_min": -120.0
+ },
+ {
+  "sym": "JTOUSDT",
+  "listagem_spot_ms": 1701966600000,
+  "perp_1a_vela_ms": 1702029660000,
+  "perp_antes_do_spot_min": -1051.0
+ },
+ {
+  "sym": "BLURUSDT",
+  "listagem_spot_ms": 1700816400000,
+  "perp_1a_vela_ms": 1698796800000,
+  "perp_antes_do_spot_min": 33660.0,
+  "perp_preco_m15": 0.6178,
+  "short_stop15_bruto": -0.0035610229847846675,
+  "short_stop30_bruto": -0.0035610229847846675,
+  "short_stop50_bruto": -0.0035610229847846675,
+  "funding_24h_soma": 0.00030000000000000003,
+  "funding_24h_n": 3,
+  "funding_max_abs": 0.0001
+ },
+ {
+  "sym": "ORDIUSDT",
+  "listagem_spot_ms": 1699358400000,
+  "perp_1a_vela_ms": 1699360200000,
+  "perp_antes_do_spot_min": -30.0
+ },
+ {
+  "sym": "TIAUSDT",
+  "listagem_spot_ms": 1698768000000,
+  "perp_1a_vela_ms": 1698775200000,
+  "perp_antes_do_spot_min": -120.0
+ },
+ {
+  "sym": "NTRNUSDT",
+  "listagem_spot_ms": 1696939200000,
+  "perp_1a_vela_ms": 1699963200000,
+  "perp_antes_do_spot_min": -50400.0
+ }
+]

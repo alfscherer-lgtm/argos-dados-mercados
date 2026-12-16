@@ -1,0 +1,2250 @@
+{
+ "acesso": {
+  "mexc": 200,
+  "gate": 200,
+  "kucoin": 200,
+  "bitget": 200,
+  "okx": 200,
+  "bybit": 403
+ },
+ "tokens": [
+  {
+   "sym": "MONUSDT",
+   "anuncio_ms": 1796194375665,
+   "listagem_ms": 1796205600000,
+   "mexc": {
+    "primeira_vela_ms": 1796187300000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.0094,
+    "p_abertura_binance": 0.00959,
+    "max_anuncio_ate_abertura": 0.00988,
+    "p_abertura_mais_15m": 0.00929,
+    "p_abertura_mais_24h": 0.0085,
+    "vol_quote_anuncio_ate_abertura": 39913.10431,
+    "n_velas": 349
+   },
+   "gate": {
+    "primeira_vela_ms": 1796184000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.009355,
+    "p_abertura_binance": 0.009573,
+    "max_anuncio_ate_abertura": 0.009876,
+    "p_abertura_mais_15m": 0.009503,
+    "p_abertura_mais_24h": 0.008524,
+    "vol_quote_anuncio_ate_abertura": 1239899.703742,
+    "n_velas": 31
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1796187300000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.00944,
+    "p_abertura_binance": 0.00958,
+    "max_anuncio_ate_abertura": 0.00985,
+    "p_abertura_mais_15m": 0.00938,
+    "p_abertura_mais_24h": 0.00849,
+    "vol_quote_anuncio_ate_abertura": 174314.072918,
+    "n_velas": 349
+   },
+   "bitget": {
+    "primeira_vela_ms": 1796191800000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.00943,
+    "p_abertura_binance": 0.00958,
+    "max_anuncio_ate_abertura": 0.00989,
+    "p_abertura_mais_15m": 0.00937,
+    "p_abertura_mais_24h": 0.00924,
+    "vol_quote_anuncio_ate_abertura": 372742.429154,
+    "n_velas": 200
+   },
+   "okx": {
+    "primeira_vela_ms": 1796193300000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.009438,
+    "p_abertura_binance": 0.009572,
+    "max_anuncio_ate_abertura": 0.00988,
+    "p_abertura_mais_15m": 0.009374,
+    "p_abertura_mais_24h": 0.009148,
+    "vol_quote_anuncio_ate_abertura": 2490967.0043349,
+    "n_velas": 100
+   }
+  },
+  {
+   "sym": "PREDICTUSDT",
+   "anuncio_ms": 1793274532329,
+   "listagem_ms": 1796983200000,
+   "kucoin": {
+    "primeira_vela_ms": 1796983200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.7043,
+    "p_abertura_mais_24h": 0.8843,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 96
+   }
+  },
+  {
+   "sym": "HYPEUSDT",
+   "anuncio_ms": 1790235038608,
+   "listagem_ms": 1790247600000,
+   "mexc": {
+    "primeira_vela_ms": 1790228100000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 93.12,
+    "p_abertura_binance": 91.21,
+    "max_anuncio_ate_abertura": 94.94,
+    "p_abertura_mais_15m": 91.56,
+    "p_abertura_mais_24h": 93.97,
+    "vol_quote_anuncio_ate_abertura": 673857.98,
+    "n_velas": 353
+   },
+   "gate": {
+    "primeira_vela_ms": 1790226000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 93.86,
+    "p_abertura_binance": 91.17,
+    "max_anuncio_ate_abertura": 93.97,
+    "p_abertura_mais_15m": 91.0,
+    "p_abertura_mais_24h": 93.98,
+    "vol_quote_anuncio_ate_abertura": 4880040.21338,
+    "n_velas": 31
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1790228100000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 93.058,
+    "p_abertura_binance": 91.218,
+    "max_anuncio_ate_abertura": 94.89,
+    "p_abertura_mais_15m": 91.47,
+    "p_abertura_mais_24h": 93.937,
+    "vol_quote_anuncio_ate_abertura": 646190.74478,
+    "n_velas": 353
+   },
+   "bitget": {
+    "primeira_vela_ms": 1790232600000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 93.075,
+    "p_abertura_binance": 91.202,
+    "max_anuncio_ate_abertura": 94.913,
+    "p_abertura_mais_15m": 91.483,
+    "p_abertura_mais_24h": 92.154,
+    "vol_quote_anuncio_ate_abertura": 4230873.79902,
+    "n_velas": 200
+   },
+   "okx": {
+    "primeira_vela_ms": 1790234100000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 93.089,
+    "p_abertura_binance": 91.199,
+    "max_anuncio_ate_abertura": 94.927,
+    "p_abertura_mais_15m": 91.49,
+    "p_abertura_mais_24h": 92.924,
+    "vol_quote_anuncio_ate_abertura": 14840258.4925662,
+    "n_velas": 100
+   }
+  },
+  {
+   "sym": "牛来USDT",
+   "anuncio_ms": 1788953419513,
+   "listagem_ms": 1788964200000,
+   "mexc": {
+    "primeira_vela_ms": 1788946500000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.098462,
+    "p_abertura_binance": 0.11186,
+    "max_anuncio_ate_abertura": 0.129187,
+    "p_abertura_mais_15m": 0.103607,
+    "p_abertura_mais_24h": 0.083644,
+    "vol_quote_anuncio_ate_abertura": 543239.583947,
+    "n_velas": 347
+   },
+   "gate": {
+    "primeira_vela_ms": 1788944400000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.12116,
+    "p_abertura_binance": 0.09944,
+    "max_anuncio_ate_abertura": 0.12341,
+    "p_abertura_mais_15m": 0.09944,
+    "p_abertura_mais_24h": 0.08391,
+    "vol_quote_anuncio_ate_abertura": 3471322.10854,
+    "n_velas": 30
+   }
+  },
+  {
+   "sym": "MARSCOINUSDT",
+   "anuncio_ms": 1788516901870,
+   "listagem_ms": 1788526800000,
+   "mexc": {
+    "primeira_vela_ms": 1788510000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.11086,
+    "p_abertura_binance": 0.17777,
+    "max_anuncio_ate_abertura": 0.19666,
+    "p_abertura_mais_15m": 0.16295,
+    "p_abertura_mais_24h": 0.24816,
+    "vol_quote_anuncio_ate_abertura": 1688286.08788,
+    "n_velas": 344
+   },
+   "gate": {
+    "primeira_vela_ms": 1788508800000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.18151,
+    "p_abertura_binance": 0.17709,
+    "max_anuncio_ate_abertura": 0.19697,
+    "p_abertura_mais_15m": 0.17454,
+    "p_abertura_mais_24h": 0.248,
+    "vol_quote_anuncio_ate_abertura": 4555445.20445,
+    "n_velas": 30
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1788591600000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": null,
+    "p_abertura_mais_24h": 0.2476,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 72
+   }
+  },
+  {
+   "sym": "AEROUSDT",
+   "anuncio_ms": 1784273401964,
+   "listagem_ms": 1784304000000,
+   "mexc": {
+    "primeira_vela_ms": 1784266500000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.474,
+    "p_abertura_binance": 0.4938,
+    "max_anuncio_ate_abertura": 0.5043,
+    "p_abertura_mais_15m": 0.4964,
+    "p_abertura_mais_24h": 0.4523,
+    "vol_quote_anuncio_ate_abertura": 163130.0109,
+    "n_velas": 413
+   },
+   "gate": {
+    "primeira_vela_ms": 1784264400000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.4932,
+    "p_abertura_binance": 0.4925,
+    "max_anuncio_ate_abertura": 0.503,
+    "p_abertura_mais_15m": 0.4887,
+    "p_abertura_mais_24h": 0.4519,
+    "vol_quote_anuncio_ate_abertura": 1379432.887574,
+    "n_velas": 36
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1784266500000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.4739,
+    "p_abertura_binance": 0.4918,
+    "max_anuncio_ate_abertura": 0.5191,
+    "p_abertura_mais_15m": 0.4956,
+    "p_abertura_mais_24h": 0.4523,
+    "vol_quote_anuncio_ate_abertura": 304032.943339,
+    "n_velas": 413
+   },
+   "bitget": {
+    "primeira_vela_ms": 1784271000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.4738,
+    "p_abertura_binance": 0.4926,
+    "max_anuncio_ate_abertura": 0.5028,
+    "p_abertura_mais_15m": 0.4953,
+    "p_abertura_mais_24h": 0.4726,
+    "vol_quote_anuncio_ate_abertura": 747411.294905,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "REUSDT",
+   "anuncio_ms": 1781776041424,
+   "listagem_ms": 1781791200000,
+   "mexc": {
+    "primeira_vela_ms": 1781784600000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.44,
+    "max_anuncio_ate_abertura": 0.68,
+    "p_abertura_mais_15m": 0.42,
+    "p_abertura_mais_24h": 0.76615,
+    "vol_quote_anuncio_ate_abertura": 148018.17906,
+    "n_velas": 310
+   },
+   "gate": {
+    "primeira_vela_ms": 1781791200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.5626,
+    "p_abertura_mais_24h": 0.75723,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 25
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1781791200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.41057,
+    "p_abertura_mais_24h": 0.7543,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 288
+   },
+   "bitget": {
+    "primeira_vela_ms": 1781791200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.41121,
+    "p_abertura_mais_24h": 0.44164,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 141
+   },
+   "okx": {
+    "primeira_vela_ms": 1781791200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.413,
+    "p_abertura_mais_24h": 0.51162,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 46
+   }
+  },
+  {
+   "sym": "GENIUSUSDT",
+   "anuncio_ms": 1779434315961,
+   "listagem_ms": 1779451200000,
+   "mexc": {
+    "primeira_vela_ms": 1779427200000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.54575,
+    "p_abertura_binance": 0.6028,
+    "max_anuncio_ate_abertura": 0.60833,
+    "p_abertura_mais_15m": 0.61966,
+    "p_abertura_mais_24h": 0.65054,
+    "vol_quote_anuncio_ate_abertura": 570302.91287,
+    "n_velas": 368
+   },
+   "gate": {
+    "primeira_vela_ms": 1779426000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.5531,
+    "p_abertura_binance": 0.6024,
+    "max_anuncio_ate_abertura": 0.6099,
+    "p_abertura_mais_15m": 0.5828,
+    "p_abertura_mais_24h": 0.6512,
+    "vol_quote_anuncio_ate_abertura": 3388861.24083,
+    "n_velas": 32
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1779427200000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.5429,
+    "p_abertura_binance": 0.6042,
+    "max_anuncio_ate_abertura": 0.6081,
+    "p_abertura_mais_15m": 0.6174,
+    "p_abertura_mais_24h": 0.6526,
+    "vol_quote_anuncio_ate_abertura": 384400.204774,
+    "n_velas": 368
+   },
+   "bitget": {
+    "primeira_vela_ms": 1779431700000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.54948,
+    "p_abertura_binance": 0.60186,
+    "max_anuncio_ate_abertura": 0.61,
+    "p_abertura_mais_15m": 0.61902,
+    "p_abertura_mais_24h": 0.64447,
+    "vol_quote_anuncio_ate_abertura": 3692500.5015455,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "OPGUSDT",
+   "anuncio_ms": 1779434315961,
+   "listagem_ms": 1779451200000,
+   "mexc": {
+    "primeira_vela_ms": 1779427200000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.2867,
+    "p_abertura_binance": 0.2714,
+    "max_anuncio_ate_abertura": 0.3006,
+    "p_abertura_mais_15m": 0.2734,
+    "p_abertura_mais_24h": 0.2103,
+    "vol_quote_anuncio_ate_abertura": 582892.7669,
+    "n_velas": 368
+   },
+   "gate": {
+    "primeira_vela_ms": 1779426000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.2935,
+    "p_abertura_binance": 0.2719,
+    "max_anuncio_ate_abertura": 0.3005,
+    "p_abertura_mais_15m": 0.2592,
+    "p_abertura_mais_24h": 0.2102,
+    "vol_quote_anuncio_ate_abertura": 2190392.63488,
+    "n_velas": 32
+   }
+  },
+  {
+   "sym": "AIGENSYNUSDT",
+   "anuncio_ms": 1778752803676,
+   "listagem_ms": 1778778000000,
+   "gate": {
+    "primeira_vela_ms": 1778763600000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.04792,
+    "max_anuncio_ate_abertura": 0.05155,
+    "p_abertura_mais_15m": 0.04553,
+    "p_abertura_mais_24h": 0.04074,
+    "vol_quote_anuncio_ate_abertura": 237729.64964,
+    "n_velas": 29
+   }
+  },
+  {
+   "sym": "MEGAUSDT",
+   "anuncio_ms": 1777540049704,
+   "listagem_ms": 1777546800000,
+   "mexc": {
+    "primeira_vela_ms": 1777544400000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.1962,
+    "max_anuncio_ate_abertura": 0.518,
+    "p_abertura_mais_15m": 0.1982,
+    "p_abertura_mais_24h": 0.1565,
+    "vol_quote_anuncio_ate_abertura": 217863.9646,
+    "n_velas": 296
+   },
+   "gate": {
+    "primeira_vela_ms": 1777546800000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.17017,
+    "p_abertura_mais_24h": 0.15597,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 25
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1777546800000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.19271,
+    "p_abertura_mais_24h": 0.15586,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 288
+   },
+   "bitget": {
+    "primeira_vela_ms": 1777546800000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.19188,
+    "p_abertura_mais_24h": 0.16514,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 169
+   },
+   "okx": {
+    "primeira_vela_ms": 1777546800000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.1896,
+    "p_abertura_mais_24h": 0.1601,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 74
+   }
+  },
+  {
+   "sym": "CHIPUSDT",
+   "anuncio_ms": 1776772832132,
+   "listagem_ms": 1776778200000,
+   "mexc": {
+    "primeira_vela_ms": 1776774000000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.05717,
+    "max_anuncio_ate_abertura": 0.09943,
+    "p_abertura_mais_15m": 0.05335,
+    "p_abertura_mais_24h": 0.10905,
+    "vol_quote_anuncio_ate_abertura": 187031.36419,
+    "n_velas": 302
+   },
+   "gate": {
+    "primeira_vela_ms": 1776776400000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.05884,
+    "max_anuncio_ate_abertura": 0.07,
+    "p_abertura_mais_15m": 0.05884,
+    "p_abertura_mais_24h": 0.09613,
+    "vol_quote_anuncio_ate_abertura": 269791.21666,
+    "n_velas": 25
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1776776400000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.048131,
+    "max_anuncio_ate_abertura": 0.06999,
+    "p_abertura_mais_15m": 0.049819,
+    "p_abertura_mais_24h": 0.109294,
+    "vol_quote_anuncio_ate_abertura": 156586.8616,
+    "n_velas": 294
+   }
+  },
+  {
+   "sym": "CFGUSDT",
+   "anuncio_ms": 1773656559260,
+   "listagem_ms": 1773666000000,
+   "gate": {
+    "primeira_vela_ms": 1773648000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.18508,
+    "p_abertura_binance": 0.19666,
+    "max_anuncio_ate_abertura": 0.20845,
+    "p_abertura_mais_15m": 0.21231,
+    "p_abertura_mais_24h": 0.1654,
+    "vol_quote_anuncio_ate_abertura": 640301.9980843,
+    "n_velas": 30
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1773649500000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.1477,
+    "p_abertura_binance": 0.1968,
+    "max_anuncio_ate_abertura": 0.2068,
+    "p_abertura_mais_15m": 0.2237,
+    "p_abertura_mais_24h": 0.1644,
+    "vol_quote_anuncio_ate_abertura": 228724.84917417,
+    "n_velas": 343
+   },
+   "okx": {
+    "primeira_vela_ms": 1773655500000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.1733,
+    "p_abertura_binance": 0.19695,
+    "max_anuncio_ate_abertura": 0.2072,
+    "p_abertura_mais_15m": 0.2225,
+    "p_abertura_mais_24h": 0.20026,
+    "vol_quote_anuncio_ate_abertura": 2731324.4365225476,
+    "n_velas": 100
+   }
+  },
+  {
+   "sym": "KATUSDT",
+   "anuncio_ms": 1773366336337,
+   "listagem_ms": 1773838800000,
+   "gate": {
+    "primeira_vela_ms": 1773838800000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.01193,
+    "p_abertura_mais_24h": 0.01042,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 25
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1773838800000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.01402,
+    "p_abertura_mais_24h": 0.01039,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 288
+   }
+  },
+  {
+   "sym": "ROBOUSDT",
+   "anuncio_ms": 1772629994452,
+   "listagem_ms": 1772641800000,
+   "mexc": {
+    "primeira_vela_ms": 1772622900000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.04805,
+    "p_abertura_binance": 0.04615,
+    "max_anuncio_ate_abertura": 0.0483,
+    "p_abertura_mais_15m": 0.04566,
+    "p_abertura_mais_24h": 0.04284,
+    "vol_quote_anuncio_ate_abertura": 476185.98415,
+    "n_velas": 351
+   },
+   "gate": {
+    "primeira_vela_ms": 1772622000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.045455,
+    "p_abertura_binance": 0.04337,
+    "max_anuncio_ate_abertura": 0.047219,
+    "p_abertura_mais_15m": 0.04337,
+    "p_abertura_mais_24h": 0.041327,
+    "vol_quote_anuncio_ate_abertura": 2289513.758971,
+    "n_velas": 30
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1772622900000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.04791,
+    "p_abertura_binance": 0.04605,
+    "max_anuncio_ate_abertura": 0.04868,
+    "p_abertura_mais_15m": 0.04553,
+    "p_abertura_mais_24h": 0.04289,
+    "vol_quote_anuncio_ate_abertura": 548095.466238,
+    "n_velas": 351
+   },
+   "bitget": {
+    "primeira_vela_ms": 1772627400000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.048524,
+    "p_abertura_binance": 0.046076,
+    "max_anuncio_ate_abertura": 0.048524,
+    "p_abertura_mais_15m": 0.045509,
+    "p_abertura_mais_24h": 0.044707,
+    "vol_quote_anuncio_ate_abertura": 1188540.54786338,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "ESPUSDT",
+   "anuncio_ms": 1770881303176,
+   "listagem_ms": 1770901200000,
+   "mexc": {
+    "primeira_vela_ms": 1770894900000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.069,
+    "max_anuncio_ate_abertura": 0.10498,
+    "p_abertura_mais_15m": 0.07464,
+    "p_abertura_mais_24h": 0.05897,
+    "vol_quote_anuncio_ate_abertura": 328389.42316,
+    "n_velas": 309
+   },
+   "gate": {
+    "primeira_vela_ms": 1770901200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.07486,
+    "p_abertura_mais_24h": 0.05858,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 25
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1770901200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.07501,
+    "p_abertura_mais_24h": 0.05906,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 288
+   }
+  },
+  {
+   "sym": "ZAMAUSDT",
+   "anuncio_ms": 1770006523224,
+   "listagem_ms": 1770037200000,
+   "mexc": {
+    "primeira_vela_ms": 1770033600000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.03924,
+    "max_anuncio_ate_abertura": 0.04638,
+    "p_abertura_mais_15m": 0.03252,
+    "p_abertura_mais_24h": 0.0313,
+    "vol_quote_anuncio_ate_abertura": 899580.00773,
+    "n_velas": 300
+   },
+   "gate": {
+    "primeira_vela_ms": 1770037200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.03202,
+    "p_abertura_mais_24h": 0.03135,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 25
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1770037200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.03258,
+    "p_abertura_mais_24h": 0.03132,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 288
+   },
+   "bitget": {
+    "primeira_vela_ms": 1770037200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.032459,
+    "p_abertura_mais_24h": 0.03506,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 89
+   }
+  },
+  {
+   "sym": "SENTUSDT",
+   "anuncio_ms": 1769059554238,
+   "listagem_ms": 1769086800000,
+   "mexc": {
+    "primeira_vela_ms": 1769083200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.02503,
+    "max_anuncio_ate_abertura": 0.02835,
+    "p_abertura_mais_15m": 0.02671,
+    "p_abertura_mais_24h": 0.02492,
+    "vol_quote_anuncio_ate_abertura": 1369042.38837,
+    "n_velas": 300
+   },
+   "gate": {
+    "primeira_vela_ms": 1769083200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.02502,
+    "max_anuncio_ate_abertura": 0.02826,
+    "p_abertura_mais_15m": 0.02241,
+    "p_abertura_mais_24h": 0.02494,
+    "vol_quote_anuncio_ate_abertura": 1460922.45626,
+    "n_velas": 26
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1769083200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.02512,
+    "max_anuncio_ate_abertura": 0.0283,
+    "p_abertura_mais_15m": 0.02667,
+    "p_abertura_mais_24h": 0.02487,
+    "vol_quote_anuncio_ate_abertura": 770879.585311,
+    "n_velas": 300
+   },
+   "bitget": {
+    "primeira_vela_ms": 1769083200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.025018,
+    "max_anuncio_ate_abertura": 0.028293,
+    "p_abertura_mais_15m": 0.026719,
+    "p_abertura_mais_24h": 0.030254,
+    "vol_quote_anuncio_ate_abertura": 1357977.49220411,
+    "n_velas": 113
+   }
+  },
+  {
+   "sym": "FOGOUSDT",
+   "anuncio_ms": 1768222253294,
+   "listagem_ms": 1768485600000,
+   "gate": {
+    "primeira_vela_ms": 1768485600000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.05959,
+    "p_abertura_mais_24h": 0.04134,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 25
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1768485600000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.05631,
+    "p_abertura_mais_24h": 0.04125,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 288
+   }
+  },
+  {
+   "sym": "币安人生USDT",
+   "anuncio_ms": 1767782346580,
+   "listagem_ms": 1767794400000,
+   "mexc": {
+    "primeira_vela_ms": 1767775200000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.18792,
+    "p_abertura_binance": 0.17253,
+    "max_anuncio_ate_abertura": 0.19588,
+    "p_abertura_mais_15m": 0.16067,
+    "p_abertura_mais_24h": 0.11969,
+    "vol_quote_anuncio_ate_abertura": 367629.17017,
+    "n_velas": 352
+   }
+  },
+  {
+   "sym": "ZKPUSDT",
+   "anuncio_ms": 1767782346580,
+   "listagem_ms": 1767794400000,
+   "mexc": {
+    "primeira_vela_ms": 1767775200000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.1409,
+    "p_abertura_binance": 0.1657,
+    "max_anuncio_ate_abertura": 0.1811,
+    "p_abertura_mais_15m": 0.1808,
+    "p_abertura_mais_24h": 0.1694,
+    "vol_quote_anuncio_ate_abertura": 1884837.026,
+    "n_velas": 352
+   },
+   "gate": {
+    "primeira_vela_ms": 1767772800000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.1651,
+    "p_abertura_binance": 0.1657,
+    "max_anuncio_ate_abertura": 0.185,
+    "p_abertura_mais_15m": 0.1976,
+    "p_abertura_mais_24h": 0.1696,
+    "vol_quote_anuncio_ate_abertura": 3390165.46524,
+    "n_velas": 31
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1767775200000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.13973,
+    "p_abertura_binance": 0.16592,
+    "max_anuncio_ate_abertura": 0.18261,
+    "p_abertura_mais_15m": 0.17934,
+    "p_abertura_mais_24h": 0.16972,
+    "vol_quote_anuncio_ate_abertura": 1644609.306894,
+    "n_velas": 352
+   }
+  },
+  {
+   "sym": "BANKUSDT",
+   "anuncio_ms": 1763028026501,
+   "listagem_ms": 1763042400000,
+   "gate": {
+    "primeira_vela_ms": 1763020800000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.07822,
+    "p_abertura_binance": 0.08235,
+    "max_anuncio_ate_abertura": 0.09562,
+    "p_abertura_mais_15m": 0.05738,
+    "p_abertura_mais_24h": 0.05158,
+    "vol_quote_anuncio_ate_abertura": 6332852.3904432,
+    "n_velas": 31
+   },
+   "bitget": {
+    "primeira_vela_ms": 1763025600000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.07824,
+    "p_abertura_binance": 0.08185,
+    "max_anuncio_ate_abertura": 0.13749,
+    "p_abertura_mais_15m": 0.06537,
+    "p_abertura_mais_24h": 0.05259,
+    "vol_quote_anuncio_ate_abertura": 21762537.6315703,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "METUSDT",
+   "anuncio_ms": 1763028026501,
+   "listagem_ms": 1763042400000,
+   "gate": {
+    "primeira_vela_ms": 1763020800000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.4866,
+    "p_abertura_binance": 0.5064,
+    "max_anuncio_ate_abertura": 0.5121,
+    "p_abertura_mais_15m": 0.4514,
+    "p_abertura_mais_24h": 0.45,
+    "vol_quote_anuncio_ate_abertura": 3889601.41911,
+    "n_velas": 31
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1763021100000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.4865,
+    "p_abertura_binance": 0.5052,
+    "max_anuncio_ate_abertura": 0.5225,
+    "p_abertura_mais_15m": 0.4782,
+    "p_abertura_mais_24h": 0.4517,
+    "vol_quote_anuncio_ate_abertura": 814564.458461,
+    "n_velas": 359
+   },
+   "bitget": {
+    "primeira_vela_ms": 1763025600000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.4873,
+    "p_abertura_binance": 0.5053,
+    "max_anuncio_ate_abertura": 0.5226,
+    "p_abertura_mais_15m": 0.4779,
+    "p_abertura_mais_24h": 0.4246,
+    "vol_quote_anuncio_ate_abertura": 945695.582729,
+    "n_velas": 200
+   },
+   "okx": {
+    "primeira_vela_ms": 1763027100000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.4867,
+    "p_abertura_binance": 0.5051,
+    "max_anuncio_ate_abertura": 0.5243,
+    "p_abertura_mais_15m": 0.4779,
+    "p_abertura_mais_24h": 0.4062,
+    "vol_quote_anuncio_ate_abertura": 4150506.844438,
+    "n_velas": 100
+   }
+  },
+  {
+   "sym": "GIGGLEUSDT",
+   "anuncio_ms": 1761361338417,
+   "listagem_ms": 1761372000000,
+   "gate": {
+    "primeira_vela_ms": 1761354000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 272.9,
+    "p_abertura_binance": 257.01,
+    "max_anuncio_ate_abertura": 288.92,
+    "p_abertura_mais_15m": 221.41,
+    "p_abertura_mais_24h": 238.84,
+    "vol_quote_anuncio_ate_abertura": 5145189.24095,
+    "n_velas": 30
+   },
+   "kucoin": {
+    "primeira_vela_ms": 1761354300000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 184.58,
+    "p_abertura_binance": 256.09,
+    "max_anuncio_ate_abertura": 287.59,
+    "p_abertura_mais_15m": 222.12,
+    "p_abertura_mais_24h": 238.45,
+    "vol_quote_anuncio_ate_abertura": 3242941.73332,
+    "n_velas": 347
+   }
+  },
+  {
+   "sym": "ASTERUSDT",
+   "anuncio_ms": 1759736929954,
+   "listagem_ms": 1759752000000,
+   "kucoin": {
+    "primeira_vela_ms": 1759729800000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 1.9803,
+    "p_abertura_binance": 2.0725,
+    "max_anuncio_ate_abertura": 2.0875,
+    "p_abertura_mais_15m": 2.0781,
+    "p_abertura_mais_24h": 2.0549,
+    "vol_quote_anuncio_ate_abertura": 10428416.728551,
+    "n_velas": 362
+   },
+   "bitget": {
+    "primeira_vela_ms": 1759748400000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 2.1387,
+    "max_anuncio_ate_abertura": 2.1395,
+    "p_abertura_mais_15m": 2.0778,
+    "p_abertura_mais_24h": 2.0451,
+    "vol_quote_anuncio_ate_abertura": 2582750.168454,
+    "n_velas": 153
+   }
+  },
+  {
+   "sym": "AVNTUSDT",
+   "anuncio_ms": 1757908021934,
+   "listagem_ms": 1757912400000,
+   "kucoin": {
+    "primeira_vela_ms": 1757901000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.8771,
+    "p_abertura_binance": 1.08148,
+    "max_anuncio_ate_abertura": 1.22484,
+    "p_abertura_mais_15m": 1.0781,
+    "p_abertura_mais_24h": 1.11439,
+    "vol_quote_anuncio_ate_abertura": 4217618.712734,
+    "n_velas": 326
+   },
+   "bitget": {
+    "primeira_vela_ms": 1757905500000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.88091,
+    "p_abertura_binance": 1.07711,
+    "max_anuncio_ate_abertura": 1.194,
+    "p_abertura_mais_15m": 1.07932,
+    "p_abertura_mais_24h": 1.21071,
+    "vol_quote_anuncio_ate_abertura": 13670228.19934,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "PUMPUSDT",
+   "anuncio_ms": 1757590673797,
+   "listagem_ms": 1757593800000,
+   "kucoin": {
+    "primeira_vela_ms": 1757583600000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.005666,
+    "p_abertura_binance": 0.005691,
+    "max_anuncio_ate_abertura": 0.005719,
+    "p_abertura_mais_15m": 0.005563,
+    "p_abertura_mais_24h": 0.006108,
+    "vol_quote_anuncio_ate_abertura": 716080.7766832109,
+    "n_velas": 322
+   },
+   "bitget": {
+    "primeira_vela_ms": 1757588100000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.005667,
+    "p_abertura_binance": 0.005686,
+    "max_anuncio_ate_abertura": 0.00572,
+    "p_abertura_mais_15m": 0.005557,
+    "p_abertura_mais_24h": 0.006144,
+    "vol_quote_anuncio_ate_abertura": 9888594.96556422,
+    "n_velas": 200
+   },
+   "okx": {
+    "primeira_vela_ms": 1757589600000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.00567,
+    "p_abertura_binance": 0.005693,
+    "max_anuncio_ate_abertura": 0.005725,
+    "p_abertura_mais_15m": 0.005558,
+    "p_abertura_mais_24h": 0.005489,
+    "vol_quote_anuncio_ate_abertura": 5621495.343805,
+    "n_velas": 100
+   }
+  },
+  {
+   "sym": "WLFIUSDT",
+   "anuncio_ms": 1756691345082,
+   "listagem_ms": 1756731600000,
+   "kucoin": {
+    "primeira_vela_ms": 1756731600000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.3105,
+    "p_abertura_mais_24h": 0.2278,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 288
+   },
+   "bitget": {
+    "primeira_vela_ms": 1756731600000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.3017,
+    "p_abertura_mais_24h": 0.2484,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 57
+   }
+  },
+  {
+   "sym": "SYRUPUSDT",
+   "anuncio_ms": 1746530720814,
+   "listagem_ms": 1746543600000,
+   "kucoin": {
+    "primeira_vela_ms": 1746523800000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.1883,
+    "p_abertura_binance": 0.2281,
+    "max_anuncio_ate_abertura": 0.2305,
+    "p_abertura_mais_15m": 0.2602,
+    "p_abertura_mais_24h": 0.21,
+    "vol_quote_anuncio_ate_abertura": 505564.098097,
+    "n_velas": 354
+   },
+   "bitget": {
+    "primeira_vela_ms": 1746540000000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.2298,
+    "max_anuncio_ate_abertura": 0.425,
+    "p_abertura_mais_15m": 0.26,
+    "p_abertura_mais_24h": 0.2076,
+    "vol_quote_anuncio_ate_abertura": 499078.738143,
+    "n_velas": 161
+   }
+  },
+  {
+   "sym": "KMNOUSDT",
+   "anuncio_ms": 1746530720814,
+   "listagem_ms": 1746543600000,
+   "kucoin": {
+    "primeira_vela_ms": 1746523800000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.077999,
+    "p_abertura_binance": 0.089298,
+    "max_anuncio_ate_abertura": 0.094283,
+    "p_abertura_mais_15m": 0.080213,
+    "p_abertura_mais_24h": 0.068607,
+    "vol_quote_anuncio_ate_abertura": 715581.874025,
+    "n_velas": 354
+   },
+   "bitget": {
+    "primeira_vela_ms": 1746528300000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.0781,
+    "p_abertura_binance": 0.08928,
+    "max_anuncio_ate_abertura": 0.0953,
+    "p_abertura_mais_15m": 0.08002,
+    "p_abertura_mais_24h": 0.07807,
+    "vol_quote_anuncio_ate_abertura": 433630.1092126,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "ONDOUSDT",
+   "anuncio_ms": 1744366114456,
+   "listagem_ms": 1744380000000,
+   "kucoin": {
+    "primeira_vela_ms": 1744359000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.86472,
+    "p_abertura_binance": 0.90557,
+    "max_anuncio_ate_abertura": 0.92173,
+    "p_abertura_mais_15m": 0.89003,
+    "p_abertura_mais_24h": 0.90162,
+    "vol_quote_anuncio_ate_abertura": 3304533.1407753383,
+    "n_velas": 358
+   },
+   "bitget": {
+    "primeira_vela_ms": 1744363500000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.8636,
+    "p_abertura_binance": 0.906,
+    "max_anuncio_ate_abertura": 0.922,
+    "p_abertura_mais_15m": 0.8907,
+    "p_abertura_mais_24h": 0.8924,
+    "vol_quote_anuncio_ate_abertura": 12591366.330799,
+    "n_velas": 200
+   },
+   "okx": {
+    "primeira_vela_ms": 1744365000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.864,
+    "p_abertura_binance": 0.9058,
+    "max_anuncio_ate_abertura": 0.9216,
+    "p_abertura_mais_15m": 0.8901,
+    "p_abertura_mais_24h": 0.9051,
+    "vol_quote_anuncio_ate_abertura": 9406594.6952231,
+    "n_velas": 100
+   }
+  },
+  {
+   "sym": "BIGTIMEUSDT",
+   "anuncio_ms": 1744366114456,
+   "listagem_ms": 1744380000000,
+   "kucoin": {
+    "primeira_vela_ms": 1744359000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.07331,
+    "p_abertura_binance": 0.07859,
+    "max_anuncio_ate_abertura": 0.08333,
+    "p_abertura_mais_15m": 0.07606,
+    "p_abertura_mais_24h": 0.07165,
+    "vol_quote_anuncio_ate_abertura": 858628.317587473,
+    "n_velas": 358
+   },
+   "bitget": {
+    "primeira_vela_ms": 1744363500000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.07358,
+    "p_abertura_binance": 0.07842,
+    "max_anuncio_ate_abertura": 0.083,
+    "p_abertura_mais_15m": 0.07632,
+    "p_abertura_mais_24h": 0.07186,
+    "vol_quote_anuncio_ate_abertura": 1798402.0327458,
+    "n_velas": 200
+   },
+   "okx": {
+    "primeira_vela_ms": 1744365000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.07308,
+    "p_abertura_binance": 0.07858,
+    "max_anuncio_ate_abertura": 0.08379,
+    "p_abertura_mais_15m": 0.07632,
+    "p_abertura_mais_24h": 0.07441,
+    "vol_quote_anuncio_ate_abertura": 13554022.8710715,
+    "n_velas": 100
+   }
+  },
+  {
+   "sym": "VIRTUALUSDT",
+   "anuncio_ms": 1744366114456,
+   "listagem_ms": 1744380000000,
+   "kucoin": {
+    "primeira_vela_ms": 1744359000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.538,
+    "p_abertura_binance": 0.561,
+    "max_anuncio_ate_abertura": 0.57,
+    "p_abertura_mais_15m": 0.558,
+    "p_abertura_mais_24h": 0.564,
+    "vol_quote_anuncio_ate_abertura": 2115700.40451,
+    "n_velas": 358
+   },
+   "bitget": {
+    "primeira_vela_ms": 1744363500000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.5372,
+    "p_abertura_binance": 0.5606,
+    "max_anuncio_ate_abertura": 0.5705,
+    "p_abertura_mais_15m": 0.5577,
+    "p_abertura_mais_24h": 0.5525,
+    "vol_quote_anuncio_ate_abertura": 9992548.415641,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "MUBARAKUSDT",
+   "anuncio_ms": 1743096432114,
+   "listagem_ms": 1743109200000,
+   "kucoin": {
+    "primeira_vela_ms": 1743089400000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.14103,
+    "p_abertura_binance": 0.13927,
+    "max_anuncio_ate_abertura": 0.14262,
+    "p_abertura_mais_15m": 0.12461,
+    "p_abertura_mais_24h": 0.08721,
+    "vol_quote_anuncio_ate_abertura": 3690531.183504,
+    "n_velas": 354
+   },
+   "bitget": {
+    "primeira_vela_ms": 1743093900000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.14162,
+    "p_abertura_binance": 0.13912,
+    "max_anuncio_ate_abertura": 0.14268,
+    "p_abertura_mais_15m": 0.12375,
+    "p_abertura_mais_24h": 0.08605,
+    "vol_quote_anuncio_ate_abertura": 8805801.5677372,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "BROCCOLI714USDT",
+   "anuncio_ms": 1743096432114,
+   "listagem_ms": 1743109200000
+  },
+  {
+   "sym": "TUTUSDT",
+   "anuncio_ms": 1743096432114,
+   "listagem_ms": 1743109200000,
+   "kucoin": {
+    "primeira_vela_ms": 1743089400000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.0408,
+    "p_abertura_binance": 0.04755,
+    "max_anuncio_ate_abertura": 0.05985,
+    "p_abertura_mais_15m": 0.04397,
+    "p_abertura_mais_24h": 0.0395,
+    "vol_quote_anuncio_ate_abertura": 5544648.145821605,
+    "n_velas": 354
+   },
+   "bitget": {
+    "primeira_vela_ms": 1743093900000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.04038,
+    "p_abertura_binance": 0.047504,
+    "max_anuncio_ate_abertura": 0.059892,
+    "p_abertura_mais_15m": 0.04411,
+    "p_abertura_mais_24h": 0.03784,
+    "vol_quote_anuncio_ate_abertura": 12874896.61743,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "BANANAS31USDT",
+   "anuncio_ms": 1743096432114,
+   "listagem_ms": 1743109200000,
+   "bitget": {
+    "primeira_vela_ms": 1743093900000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.006964,
+    "p_abertura_binance": 0.007185,
+    "max_anuncio_ate_abertura": 0.008413,
+    "p_abertura_mais_15m": 0.006969,
+    "p_abertura_mais_24h": 0.005586,
+    "vol_quote_anuncio_ate_abertura": 767375.71644173,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "REDUSDT",
+   "anuncio_ms": 1741162502003,
+   "listagem_ms": 1740736800000
+  },
+  {
+   "sym": "1000CHEEMSUSDT",
+   "anuncio_ms": 1739085031264,
+   "listagem_ms": 1739098800000
+  },
+  {
+   "sym": "TSTUSDT",
+   "anuncio_ms": 1739085031264,
+   "listagem_ms": 1739098800000
+  },
+  {
+   "sym": "TRUMPUSDT",
+   "anuncio_ms": 1737259542151,
+   "listagem_ms": 1737275400000,
+   "kucoin": {
+    "primeira_vela_ms": 1737252600000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 31.087,
+    "p_abertura_binance": 47.3,
+    "max_anuncio_ate_abertura": 49.0,
+    "p_abertura_mais_15m": 53.267,
+    "p_abertura_mais_24h": 56.445,
+    "vol_quote_anuncio_ate_abertura": 146630352.05000734,
+    "n_velas": 364
+   },
+   "bitget": {
+    "primeira_vela_ms": 1737257100000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 31.097,
+    "p_abertura_binance": 46.969,
+    "max_anuncio_ate_abertura": 48.334,
+    "p_abertura_mais_15m": 51.266,
+    "p_abertura_mais_24h": 66.894,
+    "vol_quote_anuncio_ate_abertura": 269628422.28899,
+    "n_velas": 200
+   },
+   "okx": {
+    "primeira_vela_ms": 1737262800000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 46.979,
+    "max_anuncio_ate_abertura": 48.3,
+    "p_abertura_mais_15m": 53.31,
+    "p_abertura_mais_24h": 69.686,
+    "vol_quote_anuncio_ate_abertura": 560484164.735046,
+    "n_velas": 86
+   }
+  },
+  {
+   "sym": "AIXBTUSDT",
+   "anuncio_ms": 1736499327639,
+   "listagem_ms": 1736514000000,
+   "kucoin": {
+    "primeira_vela_ms": 1736492400000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.4417,
+    "p_abertura_binance": 0.5804,
+    "max_anuncio_ate_abertura": 0.5975,
+    "p_abertura_mais_15m": 0.535,
+    "p_abertura_mais_24h": 0.4775,
+    "vol_quote_anuncio_ate_abertura": 1582896.257225,
+    "n_velas": 360
+   },
+   "bitget": {
+    "primeira_vela_ms": 1736496900000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.4424,
+    "p_abertura_binance": 0.5802,
+    "max_anuncio_ate_abertura": 0.6026,
+    "p_abertura_mais_15m": 0.534,
+    "p_abertura_mais_24h": 0.4855,
+    "vol_quote_anuncio_ate_abertura": 7833205.123224,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "CGPTUSDT",
+   "anuncio_ms": 1736499327639,
+   "listagem_ms": 1736514000000,
+   "kucoin": {
+    "primeira_vela_ms": 1736492400000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.21715,
+    "p_abertura_binance": 0.36234,
+    "max_anuncio_ate_abertura": 0.37394,
+    "p_abertura_mais_15m": 0.3787,
+    "p_abertura_mais_24h": 0.33136,
+    "vol_quote_anuncio_ate_abertura": 4793309.6151446,
+    "n_velas": 360
+   },
+   "bitget": {
+    "primeira_vela_ms": 1736496900000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.217,
+    "p_abertura_binance": 0.36345,
+    "max_anuncio_ate_abertura": 0.37999,
+    "p_abertura_mais_15m": 0.38116,
+    "p_abertura_mais_24h": 0.34563,
+    "vol_quote_anuncio_ate_abertura": 3933863.72707,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "COOKIEUSDT",
+   "anuncio_ms": 1736499327639,
+   "listagem_ms": 1736514000000,
+   "kucoin": {
+    "primeira_vela_ms": 1736492400000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.50779,
+    "p_abertura_binance": 0.67729,
+    "max_anuncio_ate_abertura": 0.77283,
+    "p_abertura_mais_15m": 0.58063,
+    "p_abertura_mais_24h": 0.52552,
+    "vol_quote_anuncio_ate_abertura": 5426688.140052,
+    "n_velas": 360
+   },
+   "bitget": {
+    "primeira_vela_ms": 1736496900000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.50654,
+    "p_abertura_binance": 0.67732,
+    "max_anuncio_ate_abertura": 0.77193,
+    "p_abertura_mais_15m": 0.5802,
+    "p_abertura_mais_24h": 0.5605,
+    "vol_quote_anuncio_ate_abertura": 5817245.7223911,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "VELODROMEUSDT",
+   "anuncio_ms": 1734077277826,
+   "listagem_ms": 1734098400000,
+   "bitget": {
+    "primeira_vela_ms": 1734074700000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.41865,
+    "p_abertura_binance": 0.34193,
+    "max_anuncio_ate_abertura": 0.44588,
+    "p_abertura_mais_15m": 0.32552,
+    "p_abertura_mais_24h": 0.27614,
+    "vol_quote_anuncio_ate_abertura": 8099438.223247,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "USUALUSDT",
+   "anuncio_ms": 1733996345064,
+   "listagem_ms": 1732010400000
+  },
+  {
+   "sym": "MEUSDT",
+   "anuncio_ms": 1733815340546,
+   "listagem_ms": 1733842800000,
+   "kucoin": {
+    "primeira_vela_ms": 1733839200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 5.48328,
+    "max_anuncio_ate_abertura": 143.0,
+    "p_abertura_mais_15m": 4.79999,
+    "p_abertura_mais_24h": 5.39219,
+    "vol_quote_anuncio_ate_abertura": 6425308.105048,
+    "n_velas": 300
+   },
+   "bitget": {
+    "primeira_vela_ms": 1733839200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 5.4837,
+    "max_anuncio_ate_abertura": 18.2922,
+    "p_abertura_mais_15m": 4.8808,
+    "p_abertura_mais_24h": 5.558,
+    "vol_quote_anuncio_ate_abertura": 45351624.894051,
+    "n_velas": 112
+   },
+   "okx": {
+    "primeira_vela_ms": 1733839200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 5.457,
+    "max_anuncio_ate_abertura": 22.632,
+    "p_abertura_mais_15m": 4.809,
+    "p_abertura_mais_24h": 4.736,
+    "vol_quote_anuncio_ate_abertura": 100640628.11365199,
+    "n_velas": 17
+   }
+  },
+  {
+   "sym": "ACXUSDT",
+   "anuncio_ms": 1733474058953,
+   "listagem_ms": 1733490000000,
+   "bitget": {
+    "primeira_vela_ms": 1733471400000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.7346,
+    "p_abertura_binance": 1.2451,
+    "max_anuncio_ate_abertura": 1.7075,
+    "p_abertura_mais_15m": 1.64,
+    "p_abertura_mais_24h": 1.0925,
+    "vol_quote_anuncio_ate_abertura": 9507701.133737,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "ORCAUSDT",
+   "anuncio_ms": 1733474058953,
+   "listagem_ms": 1733490000000,
+   "kucoin": {
+    "primeira_vela_ms": 1733466900000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 5.095,
+    "p_abertura_binance": 7.2287,
+    "max_anuncio_ate_abertura": 8.0,
+    "p_abertura_mais_15m": 9.3,
+    "p_abertura_mais_24h": 6.3213,
+    "vol_quote_anuncio_ate_abertura": 6415626.85557191,
+    "n_velas": 365
+   },
+   "bitget": {
+    "primeira_vela_ms": 1733490000000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 9.5,
+    "p_abertura_mais_24h": 7.1,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 138
+   }
+  },
+  {
+   "sym": "ACTUSDT",
+   "anuncio_ms": 1731303569462,
+   "listagem_ms": 1731319200000,
+   "kucoin": {
+    "primeira_vela_ms": 1731296400000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.02707,
+    "p_abertura_binance": 0.31935,
+    "max_anuncio_ate_abertura": 0.4,
+    "p_abertura_mais_15m": 0.349,
+    "p_abertura_mais_24h": 0.50484,
+    "vol_quote_anuncio_ate_abertura": 3561643.200585,
+    "n_velas": 364
+   },
+   "bitget": {
+    "primeira_vela_ms": 1731300900000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.0245,
+    "p_abertura_binance": 0.32193,
+    "max_anuncio_ate_abertura": 0.37166,
+    "p_abertura_mais_15m": 0.34595,
+    "p_abertura_mais_24h": 0.42684,
+    "vol_quote_anuncio_ate_abertura": 28568575.6188044,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "PNUTUSDT",
+   "anuncio_ms": 1731303569462,
+   "listagem_ms": 1731319200000,
+   "kucoin": {
+    "primeira_vela_ms": 1731326400000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": null,
+    "p_abertura_mais_24h": 0.4195,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 264
+   },
+   "bitget": {
+    "primeira_vela_ms": 1731300900000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.1271,
+    "p_abertura_binance": 0.3955,
+    "max_anuncio_ate_abertura": 0.45,
+    "p_abertura_mais_15m": 0.3814,
+    "p_abertura_mais_24h": 0.38,
+    "vol_quote_anuncio_ate_abertura": 8203873.436405,
+    "n_velas": 200
+   },
+   "okx": {
+    "primeira_vela_ms": 1731321600000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": null,
+    "p_abertura_mais_24h": 0.4221,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 36
+   }
+  },
+  {
+   "sym": "COWUSDT",
+   "anuncio_ms": 1730869807602,
+   "listagem_ms": 1730894400000,
+   "kucoin": {
+    "primeira_vela_ms": 1730894400000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.4013,
+    "p_abertura_mais_24h": 0.5435,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 288
+   },
+   "bitget": {
+    "primeira_vela_ms": 1730890800000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.425,
+    "max_anuncio_ate_abertura": 0.4628,
+    "p_abertura_mais_15m": 0.4014,
+    "p_abertura_mais_24h": 0.4922,
+    "vol_quote_anuncio_ate_abertura": 420463.809294,
+    "n_velas": 122
+   }
+  },
+  {
+   "sym": "CETUSUSDT",
+   "anuncio_ms": 1730869807602,
+   "listagem_ms": 1730894400000,
+   "kucoin": {
+    "primeira_vela_ms": 1730862900000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.20827,
+    "p_abertura_binance": 0.31019,
+    "max_anuncio_ate_abertura": 0.35472,
+    "p_abertura_mais_15m": 0.28112,
+    "p_abertura_mais_24h": 0.37192,
+    "vol_quote_anuncio_ate_abertura": 3645175.542769823,
+    "n_velas": 393
+   },
+   "bitget": {
+    "primeira_vela_ms": 1730867400000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.20906,
+    "p_abertura_binance": 0.31062,
+    "max_anuncio_ate_abertura": 0.358,
+    "p_abertura_mais_15m": 0.28087,
+    "p_abertura_mais_24h": 0.30373,
+    "vol_quote_anuncio_ate_abertura": 1866930.4185021,
+    "n_velas": 200
+   },
+   "okx": {
+    "primeira_vela_ms": 1730868900000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.20874,
+    "p_abertura_binance": 0.30996,
+    "max_anuncio_ate_abertura": 0.35393,
+    "p_abertura_mais_15m": 0.2811,
+    "p_abertura_mais_24h": 0.2769,
+    "vol_quote_anuncio_ate_abertura": 41249621.72920382,
+    "n_velas": 100
+   }
+  },
+  {
+   "sym": "SCRUSDT",
+   "anuncio_ms": 1729214529998,
+   "listagem_ms": 1728640800000
+  },
+  {
+   "sym": "EIGENUSDT",
+   "anuncio_ms": 1727684397115,
+   "listagem_ms": 1727758800000,
+   "kucoin": {
+    "primeira_vela_ms": 1727757000000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 4.1528,
+    "max_anuncio_ate_abertura": 4.4,
+    "p_abertura_mais_15m": 4.28,
+    "p_abertura_mais_24h": 4.0097,
+    "vol_quote_anuncio_ate_abertura": 483531.523651,
+    "n_velas": 294
+   }
+  },
+  {
+   "sym": "NEIROUSDT",
+   "anuncio_ms": 1726465502167,
+   "listagem_ms": 1726480800000
+  },
+  {
+   "sym": "TURBOUSDT",
+   "anuncio_ms": 1726465502167,
+   "listagem_ms": 1726480800000,
+   "kucoin": {
+    "primeira_vela_ms": 1726480800000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 0.00433,
+    "p_abertura_mais_24h": 0.004619,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 288
+   },
+   "bitget": {
+    "primeira_vela_ms": 1726463100000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.00375382,
+    "p_abertura_binance": 0.00434717,
+    "max_anuncio_ate_abertura": 0.00480383,
+    "p_abertura_mais_15m": 0.00432418,
+    "p_abertura_mais_24h": 0.0045013,
+    "vol_quote_anuncio_ate_abertura": 6215088.78853298,
+    "n_velas": 200
+   },
+   "okx": {
+    "primeira_vela_ms": 1726464600000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.0037564,
+    "p_abertura_binance": 0.0043531,
+    "max_anuncio_ate_abertura": 0.0048,
+    "p_abertura_mais_15m": 0.0043224,
+    "p_abertura_mais_24h": 0.0045669,
+    "vol_quote_anuncio_ate_abertura": 21465578.362657987,
+    "n_velas": 100
+   }
+  },
+  {
+   "sym": "1MBABYDOGEUSDT",
+   "anuncio_ms": 1726465502167,
+   "listagem_ms": 1726480800000
+  },
+  {
+   "sym": "TONUSDT",
+   "anuncio_ms": 1723095568744,
+   "listagem_ms": 1723111200000
+  },
+  {
+   "sym": "ZROUSDT",
+   "anuncio_ms": 1718864370953,
+   "listagem_ms": 1718888400000,
+   "kucoin": {
+    "primeira_vela_ms": 1718884800000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 4.4123,
+    "max_anuncio_ate_abertura": 4.8786,
+    "p_abertura_mais_15m": 4.0837,
+    "p_abertura_mais_24h": 3.1809,
+    "vol_quote_anuncio_ate_abertura": 2763225.414296,
+    "n_velas": 300
+   },
+   "bitget": {
+    "primeira_vela_ms": 1718884800000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 4.274,
+    "max_anuncio_ate_abertura": 10.0,
+    "p_abertura_mais_15m": 4.096,
+    "p_abertura_mais_24h": 3.516,
+    "vol_quote_anuncio_ate_abertura": 2708696.33393,
+    "n_velas": 123
+   },
+   "okx": {
+    "primeira_vela_ms": 1718884800000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 4.39,
+    "max_anuncio_ate_abertura": 4.89,
+    "p_abertura_mais_15m": 4.089,
+    "p_abertura_mais_24h": 3.583,
+    "vol_quote_anuncio_ate_abertura": 24703544.304176,
+    "n_velas": 28
+   }
+  },
+  {
+   "sym": "TAOUSDT",
+   "anuncio_ms": 1712817838489,
+   "listagem_ms": 1712836800000,
+   "kucoin": {
+    "primeira_vela_ms": 1712810700000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 676.42,
+    "p_abertura_binance": 666.12,
+    "max_anuncio_ate_abertura": 700.0,
+    "p_abertura_mais_15m": 720.62,
+    "p_abertura_mais_24h": 613.81,
+    "vol_quote_anuncio_ate_abertura": 9498497.831666185,
+    "n_velas": 375
+   },
+   "bitget": {
+    "primeira_vela_ms": 1712815200000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 668.71,
+    "p_abertura_binance": 666.61,
+    "max_anuncio_ate_abertura": 692.43,
+    "p_abertura_mais_15m": 720.0,
+    "p_abertura_mais_24h": 630.56,
+    "vol_quote_anuncio_ate_abertura": 4177792.51969,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "TNSRUSDT",
+   "anuncio_ms": 1712576657942,
+   "listagem_ms": 1712590200000,
+   "kucoin": {
+    "primeira_vela_ms": 1712589300000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 2.3454,
+    "max_anuncio_ate_abertura": 4.0,
+    "p_abertura_mais_15m": 2.015,
+    "p_abertura_mais_24h": 1.9028,
+    "vol_quote_anuncio_ate_abertura": 1836775.742418,
+    "n_velas": 291
+   },
+   "bitget": {
+    "primeira_vela_ms": 1712589300000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 2.2888,
+    "max_anuncio_ate_abertura": 3.5,
+    "p_abertura_mais_15m": 1.9502,
+    "p_abertura_mais_24h": 1.6853,
+    "vol_quote_anuncio_ate_abertura": 834089.942815,
+    "n_velas": 149
+   },
+   "okx": {
+    "primeira_vela_ms": 1712589300000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 2.35,
+    "max_anuncio_ate_abertura": 2.6,
+    "p_abertura_mais_15m": 2.017,
+    "p_abertura_mais_24h": 1.764,
+    "vol_quote_anuncio_ate_abertura": 22830530.8203625,
+    "n_velas": 54
+   }
+  },
+  {
+   "sym": "BOMEUSDT",
+   "anuncio_ms": 1710581406588,
+   "listagem_ms": 1710592200000,
+   "kucoin": {
+    "primeira_vela_ms": 1710574500000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.01385,
+    "p_abertura_binance": 0.021568,
+    "max_anuncio_ate_abertura": 0.028809,
+    "p_abertura_mais_15m": 0.02377,
+    "p_abertura_mais_24h": 0.016609,
+    "vol_quote_anuncio_ate_abertura": 68972378.357352,
+    "n_velas": 347
+   },
+   "bitget": {
+    "primeira_vela_ms": 1710579000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.013874,
+    "p_abertura_binance": 0.021694,
+    "max_anuncio_ate_abertura": 0.027,
+    "p_abertura_mais_15m": 0.023397,
+    "p_abertura_mais_24h": 0.021144,
+    "vol_quote_anuncio_ate_abertura": 27887322.9207625,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "METISUSDT",
+   "anuncio_ms": 1710143970976,
+   "listagem_ms": 1710158400000,
+   "kucoin": {
+    "primeira_vela_ms": 1710136800000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 132.1,
+    "p_abertura_binance": 138.77,
+    "max_anuncio_ate_abertura": 149.0,
+    "p_abertura_mais_15m": 134.97,
+    "p_abertura_mais_24h": 130.71,
+    "vol_quote_anuncio_ate_abertura": 10446798.53817587,
+    "n_velas": 360
+   },
+   "bitget": {
+    "primeira_vela_ms": 1710141300000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 137.32,
+    "p_abertura_binance": 141.53,
+    "max_anuncio_ate_abertura": 149.0,
+    "p_abertura_mais_15m": 135.0,
+    "p_abertura_mais_24h": 134.71,
+    "vol_quote_anuncio_ate_abertura": 1066686.725622,
+    "n_velas": 200
+   },
+   "okx": {
+    "primeira_vela_ms": 1710142800000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 132.0,
+    "p_abertura_binance": 139.26,
+    "max_anuncio_ate_abertura": 145.68,
+    "p_abertura_mais_15m": 134.84,
+    "p_abertura_mais_24h": 135.85,
+    "vol_quote_anuncio_ate_abertura": 35013030.87822641,
+    "n_velas": 100
+   }
+  },
+  {
+   "sym": "WIFUSDT",
+   "anuncio_ms": 1709632897364,
+   "listagem_ms": 1709647200000,
+   "kucoin": {
+    "primeira_vela_ms": 1709625900000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 1.7005,
+    "p_abertura_binance": 1.7133,
+    "max_anuncio_ate_abertura": 1.96,
+    "p_abertura_mais_15m": 1.5955,
+    "p_abertura_mais_24h": 2.1233,
+    "vol_quote_anuncio_ate_abertura": 24939768.22622884,
+    "n_velas": 359
+   },
+   "bitget": {
+    "primeira_vela_ms": 1709630400000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 1.696,
+    "p_abertura_binance": 1.7129,
+    "max_anuncio_ate_abertura": 1.959,
+    "p_abertura_mais_15m": 1.5942,
+    "p_abertura_mais_24h": 1.5972,
+    "vol_quote_anuncio_ate_abertura": 5798577.062436,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "AXLUSDT",
+   "anuncio_ms": 1709277537028,
+   "listagem_ms": 1709292600000,
+   "kucoin": {
+    "primeira_vela_ms": 1709270400000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 1.8101,
+    "p_abertura_binance": 2.5146,
+    "max_anuncio_ate_abertura": 2.8036,
+    "p_abertura_mais_15m": 2.3071,
+    "p_abertura_mais_24h": 2.0188,
+    "vol_quote_anuncio_ate_abertura": 5051653.26271178,
+    "n_velas": 362
+   },
+   "bitget": {
+    "primeira_vela_ms": 1709274900000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 1.7849,
+    "p_abertura_binance": 2.52,
+    "max_anuncio_ate_abertura": 2.70156,
+    "p_abertura_mais_15m": 2.3,
+    "p_abertura_mais_24h": 1.99097,
+    "vol_quote_anuncio_ate_abertura": 1082549.2340187,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "STRKUSDT",
+   "anuncio_ms": 1708395922135,
+   "listagem_ms": 1708434000000,
+   "kucoin": {
+    "primeira_vela_ms": 1708430400000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 2.7443,
+    "max_anuncio_ate_abertura": 5.0,
+    "p_abertura_mais_15m": 3.1398,
+    "p_abertura_mais_24h": 1.8077,
+    "vol_quote_anuncio_ate_abertura": 12895791.15682705,
+    "n_velas": 300
+   },
+   "bitget": {
+    "primeira_vela_ms": 1708434000000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 3.1143,
+    "p_abertura_mais_24h": 1.9758,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 65
+   }
+  },
+  {
+   "sym": "DYMUSDT",
+   "anuncio_ms": 1707211617933,
+   "listagem_ms": 1707238800000,
+   "kucoin": {
+    "primeira_vela_ms": 1707238800000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": 8.732,
+    "p_abertura_mais_24h": 6.1087,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 288
+   },
+   "bitget": {
+    "primeira_vela_ms": 1707239700000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": null,
+    "max_anuncio_ate_abertura": null,
+    "p_abertura_mais_15m": null,
+    "p_abertura_mais_24h": 5.1605,
+    "vol_quote_anuncio_ate_abertura": 0,
+    "n_velas": 98
+   }
+  },
+  {
+   "sym": "RONINUSDT",
+   "anuncio_ms": 1707124296210,
+   "listagem_ms": 1707139800000,
+   "bitget": {
+    "primeira_vela_ms": 1707121800000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 3.19629434,
+    "p_abertura_binance": 2.89153024,
+    "max_anuncio_ate_abertura": 3.454,
+    "p_abertura_mais_15m": 3.01321946,
+    "p_abertura_mais_24h": 2.65240801,
+    "vol_quote_anuncio_ate_abertura": 712667.97712915,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "PYTHUSDT",
+   "anuncio_ms": 1706860207072,
+   "listagem_ms": 1706875200000,
+   "kucoin": {
+    "primeira_vela_ms": 1706853300000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.51146,
+    "p_abertura_binance": 0.51469,
+    "max_anuncio_ate_abertura": 0.54007,
+    "p_abertura_mais_15m": 0.50615,
+    "p_abertura_mais_24h": 0.49445,
+    "vol_quote_anuncio_ate_abertura": 5414474.718564393,
+    "n_velas": 361
+   },
+   "bitget": {
+    "primeira_vela_ms": 1706857800000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.51122,
+    "p_abertura_binance": 0.515,
+    "max_anuncio_ate_abertura": 0.56,
+    "p_abertura_mais_15m": 0.50771,
+    "p_abertura_mais_24h": 0.47136,
+    "vol_quote_anuncio_ate_abertura": 2986501.5130291,
+    "n_velas": 200
+   },
+   "okx": {
+    "primeira_vela_ms": 1706859300000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.5115,
+    "p_abertura_binance": 0.5151,
+    "max_anuncio_ate_abertura": 0.5408,
+    "p_abertura_mais_15m": 0.5069,
+    "p_abertura_mais_24h": 0.5136,
+    "vol_quote_anuncio_ate_abertura": 37250372.6119573,
+    "n_velas": 100
+   }
+  },
+  {
+   "sym": "JUPUSDT",
+   "anuncio_ms": 1706684813622,
+   "listagem_ms": 1706716800000,
+   "kucoin": {
+    "primeira_vela_ms": 1706713200000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.767,
+    "max_anuncio_ate_abertura": 2.1,
+    "p_abertura_mais_15m": 0.6857,
+    "p_abertura_mais_24h": 0.5934,
+    "vol_quote_anuncio_ate_abertura": 9370252.0148618,
+    "n_velas": 300
+   },
+   "bitget": {
+    "primeira_vela_ms": 1706713800000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 0.7498,
+    "max_anuncio_ate_abertura": 2.3,
+    "p_abertura_mais_15m": 0.677,
+    "p_abertura_mais_24h": 0.676,
+    "vol_quote_anuncio_ate_abertura": 1650364.944817,
+    "n_velas": 95
+   }
+  },
+  {
+   "sym": "BONKUSDT",
+   "anuncio_ms": 1702612713180,
+   "listagem_ms": 1702627200000,
+   "kucoin": {
+    "primeira_vela_ms": 1702605600000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 2.9258e-05,
+    "p_abertura_binance": 3.1572e-05,
+    "max_anuncio_ate_abertura": 3.55e-05,
+    "p_abertura_mais_15m": 3.1628e-05,
+    "p_abertura_mais_24h": 2.3846e-05,
+    "vol_quote_anuncio_ate_abertura": 36265881.24670722,
+    "n_velas": 360
+   },
+   "bitget": {
+    "primeira_vela_ms": 1702610100000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 2.89221e-05,
+    "p_abertura_binance": 3.16129e-05,
+    "max_anuncio_ate_abertura": 3.55e-05,
+    "p_abertura_mais_15m": 3.11649e-05,
+    "p_abertura_mais_24h": 2.8235e-05,
+    "vol_quote_anuncio_ate_abertura": 6254252.6412894735,
+    "n_velas": 200
+   }
+  },
+  {
+   "sym": "1000SATSUSDT",
+   "anuncio_ms": 1702361370579,
+   "listagem_ms": 1702382400000
+  },
+  {
+   "sym": "JTOUSDT",
+   "anuncio_ms": 1701950138787,
+   "listagem_ms": 1701966600000,
+   "kucoin": {
+    "primeira_vela_ms": 1701964800000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 1.56228,
+    "max_anuncio_ate_abertura": 3.67,
+    "p_abertura_mais_15m": 2.02451,
+    "p_abertura_mais_24h": 3.73887,
+    "vol_quote_anuncio_ate_abertura": 6802999.634535243,
+    "n_velas": 294
+   },
+   "bitget": {
+    "primeira_vela_ms": 1701964500000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 1.80031,
+    "max_anuncio_ate_abertura": 54.98199,
+    "p_abertura_mais_15m": 2.0,
+    "p_abertura_mais_24h": 2.91166,
+    "vol_quote_anuncio_ate_abertura": 1162252.7485861,
+    "n_velas": 144
+   }
+  },
+  {
+   "sym": "BLURUSDT",
+   "anuncio_ms": 1700806187186,
+   "listagem_ms": 1700816400000,
+   "kucoin": {
+    "primeira_vela_ms": 1700799000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.6626,
+    "p_abertura_binance": 0.6279,
+    "max_anuncio_ate_abertura": 0.6668,
+    "p_abertura_mais_15m": 0.6182,
+    "p_abertura_mais_24h": 0.6191,
+    "vol_quote_anuncio_ate_abertura": 6888069.503924374,
+    "n_velas": 346
+   },
+   "bitget": {
+    "primeira_vela_ms": 1700803500000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.6529,
+    "p_abertura_binance": 0.6274,
+    "max_anuncio_ate_abertura": 0.6658,
+    "p_abertura_mais_15m": 0.6181,
+    "p_abertura_mais_24h": 0.66973,
+    "vol_quote_anuncio_ate_abertura": 2205540.99850281,
+    "n_velas": 200
+   },
+   "okx": {
+    "primeira_vela_ms": 1700805000000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 0.6607,
+    "p_abertura_binance": 0.6279,
+    "max_anuncio_ate_abertura": 0.67,
+    "p_abertura_mais_15m": 0.6184,
+    "p_abertura_mais_24h": 0.6264,
+    "vol_quote_anuncio_ate_abertura": 55142805.09642934,
+    "n_velas": 100
+   }
+  },
+  {
+   "sym": "ORDIUSDT",
+   "anuncio_ms": 1699339453500,
+   "listagem_ms": 1699358400000,
+   "kucoin": {
+    "primeira_vela_ms": 1699332300000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 9.8073,
+    "p_abertura_binance": 11.0002,
+    "max_anuncio_ate_abertura": 12.0,
+    "p_abertura_mais_15m": 9.9607,
+    "p_abertura_mais_24h": 12.8272,
+    "vol_quote_anuncio_ate_abertura": 1868969.37816873,
+    "n_velas": 375
+   },
+   "bitget": {
+    "primeira_vela_ms": 1699336800000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 9.848,
+    "p_abertura_binance": 10.8009,
+    "max_anuncio_ate_abertura": 12.0278,
+    "p_abertura_mais_15m": 9.984,
+    "p_abertura_mais_24h": 13.1842,
+    "vol_quote_anuncio_ate_abertura": 4531035.9787915,
+    "n_velas": 200
+   },
+   "okx": {
+    "primeira_vela_ms": 1699338300000,
+    "ja_negociava_no_anuncio": true,
+    "p_anuncio": 9.876,
+    "p_abertura_binance": 10.788,
+    "max_anuncio_ate_abertura": 11.99,
+    "p_abertura_mais_15m": 9.977,
+    "p_abertura_mais_24h": 10.323,
+    "vol_quote_anuncio_ate_abertura": 86168789.5104437,
+    "n_velas": 100
+   }
+  },
+  {
+   "sym": "TIAUSDT",
+   "anuncio_ms": 1698671932206,
+   "listagem_ms": 1698768000000,
+   "kucoin": {
+    "primeira_vela_ms": 1698765300000,
+    "ja_negociava_no_anuncio": false,
+    "p_anuncio": null,
+    "p_abertura_binance": 2.3,
+    "max_anuncio_ate_abertura": 2.66,
+    "p_abertura_mais_15m": 2.1585,
+    "p_abertura_mais_24h": 2.3041,
+    "vol_quote_anuncio_ate_abertura": 5264735.05054339,
+    "n_velas": 297
+   }
+  },
+  {
+   "sym": "NTRNUSDT",
+   "anuncio_ms": 1696923917379,
+   "listagem_ms": 1696939200000
+  }
+ ]
+}
